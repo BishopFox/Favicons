@@ -1,0 +1,5738 @@
+{
+  "385597939": {
+    "description": "Skysea Client View Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/skysea-panel.yaml",
+    "nuclei_name": "skysea-client-view-panel"
+  },
+  "-60395993": {
+    "description": "Ictbroadcast Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/ictbroadcast-panel.yaml",
+    "nuclei_name": "ictbroadcast-login-panel"
+  },
+  "394527072": {
+    "description": "Brightdata Proxies",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "brightdata-proxies"
+  },
+  "213144638": {
+    "description": "Proxmox",
+    "cpe": "cpe:2.3:a:proxmox:proxmox:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/proxmox-panel.yaml",
+    "nuclei_name": "proxmox"
+  },
+  "-503480258": {
+    "description": "Blogger",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "blogger"
+  },
+  "1414300307": {
+    "description": "Oracle",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "oracle"
+  },
+  "92627686": {
+    "description": "Hitachi",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "hitachi"
+  },
+  "94231047": {
+    "description": "Hitachi Management",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "hitachi-management"
+  },
+  "-676779906": {
+    "description": "Meinberg",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "meinberg"
+  },
+  "99395752": {
+    "description": "Slack Instance",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "slack-instance"
+  },
+  "116323821": {
+    "description": "Vmware Spring Framework",
+    "cpe": "cpe:2.3:a:vmware:spring_framework:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-38819.yaml",
+    "nuclei_name": "vmware-spring-framework"
+  },
+  "-235701012": {
+    "description": "Cnservers Llc",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cnservers-llc"
+  },
+  "743365239": {
+    "description": "Atlassian",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "atlassian"
+  },
+  "2128230701": {
+    "description": "Chainpoint",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "chainpoint"
+  },
+  "-1277814690": {
+    "description": "Lacie",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "lacie"
+  },
+  "246145559": {
+    "description": "Parse",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "parse"
+  },
+  "628535358": {
+    "description": "Atlassian",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "atlassian"
+  },
+  "855273746": {
+    "description": "Jira",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "jira"
+  },
+  "1318124267": {
+    "description": "Avigilon",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "avigilon"
+  },
+  "-305179312": {
+    "description": "Confluence",
+    "cpe": null,
+    "template": "http/vulnerabilities/confluence-xslt-macro-ssrf.yaml",
+    "nuclei_name": "confluence"
+  },
+  "786533217": {
+    "description": "Openstack Swift",
+    "cpe": "cpe:2.3:a:openstack:swift:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/openstack-config.yaml",
+    "nuclei_name": "openstack-swift"
+  },
+  "432733105": {
+    "description": "Pi Star",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "pi-star"
+  },
+  "705143395": {
+    "description": "Atlassian",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "atlassian"
+  },
+  "-1255347784": {
+    "description": "Angular Io Angularjs",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "angular-io-angularjs"
+  },
+  "-1275226814": {
+    "description": "Xampp",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "xampp"
+  },
+  "-2009722838": {
+    "description": "React",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "react"
+  },
+  "981867722": {
+    "description": "Atlassian Jira",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "atlassian-jira"
+  },
+  "-923088984": {
+    "description": "Openstack",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "openstack"
+  },
+  "494866796": {
+    "description": "Aplikasi",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "aplikasi"
+  },
+  "1249285083": {
+    "description": "Ui Aircube",
+    "cpe": "cpe:2.3:h:ui:aircube:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/aircube-login.yaml",
+    "nuclei_name": "ui-aircube"
+  },
+  "-1379982221": {
+    "description": "Atlassian Bamboo",
+    "cpe": "cpe:2.3:a:atlassian:bamboo:*:*:*:*:*:*:*",
+    "template": "http/technologies/bamboo-detect.yaml",
+    "nuclei_name": "atlassian-bamboo"
+  },
+  "420473080": {
+    "description": "Exostar Managed Access Gateway",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "exostar-managed-access-gateway"
+  },
+  "-1642532491": {
+    "description": "Atlassian Confluence",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "atlassian-confluence"
+  },
+  "163842882": {
+    "description": "Cisco Meraki",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cisco-meraki"
+  },
+  "-1378182799": {
+    "description": "Archivematica",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "archivematica"
+  },
+  "-702384832": {
+    "description": "Tcn",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "tcn"
+  },
+  "-532394952": {
+    "description": "Cx",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cx"
+  },
+  "-183163807": {
+    "description": "Ace",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ace"
+  },
+  "552727997": {
+    "description": "Atlassian Jira",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "atlassian-jira"
+  },
+  "1302486561": {
+    "description": "Netdata",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "netdata"
+  },
+  "-609520537": {
+    "description": "Opengeo Suite",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "opengeo-suite"
+  },
+  "-1961046099": {
+    "description": "Dgraph Ratel",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dgraph-ratel"
+  },
+  "-1581907337": {
+    "description": "Atlassian Jira",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "atlassian-jira"
+  },
+  "1913538826": {
+    "description": "Material Dashboard",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "material-dashboard"
+  },
+  "1319699698": {
+    "description": "Form.Io",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "form.io"
+  },
+  "-1203021870": {
+    "description": "Kubeflow",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "kubeflow"
+  },
+  "-182423204": {
+    "description": "Netdata Dashboard",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "netdata-dashboard"
+  },
+  "988422585": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/default-logins/caprover/caprover-default-login.yaml",
+    "nuclei_name": "caprover---default"
+  },
+  "2113497004": {
+    "description": "Wijungle",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "wijungle"
+  },
+  "1234311970": {
+    "description": "Onera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "onera"
+  },
+  "430582574": {
+    "description": "Smartping",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "smartping"
+  },
+  "1232596212": {
+    "description": "Openstack",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "openstack"
+  },
+  "1585145626": {
+    "description": "Netdata Dashboard",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "netdata-dashboard"
+  },
+  "-219752612": {
+    "description": "Fritz!Box",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "fritz!box"
+  },
+  "-697231354": {
+    "description": "Ui Airos",
+    "cpe": "cpe:2.3:o:ui:airos:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/airos-panel.yaml",
+    "nuclei_name": "ui-airos"
+  },
+  "945408572": {
+    "description": "Fortinet Fortios",
+    "cpe": "cpe:2.3:o:fortinet:fortios:*:*:*:*:*:*:*",
+    "template": "http/cves/2016/CVE-2016-3978.yaml",
+    "nuclei_name": "fortinet-fortios"
+  },
+  "1768726119": {
+    "description": "Microsoft Exchange Server",
+    "cpe": "cpe:2.3:a:microsoft:exchange_server:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-28481.yaml",
+    "nuclei_name": "microsoft-exchange-server"
+  },
+  "2109473187": {
+    "description": "Huawei Claro",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "huawei-claro"
+  },
+  "552592949": {
+    "description": "Asus Aicloud",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "asus-aicloud"
+  },
+  "631108382": {
+    "description": "Sonicwall",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sonicwall"
+  },
+  "708578229": {
+    "description": "Google",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "google"
+  },
+  "-134375033": {
+    "description": "Plesk",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "plesk"
+  },
+  "2019488876": {
+    "description": "Dahuasecurity Dh Ipc Hdbw23A0Rn Zs Firmware",
+    "cpe": "cpe:2.3:o:dahuasecurity:dh-ipc-hdbw23a0rn-zs_firmware:*:*:*:*:*:*:*",
+    "template": "http/cves/2017/CVE-2017-7925.yaml",
+    "nuclei_name": "dahuasecurity-dh-ipc-hdbw23a0rn-zs-firmware"
+  },
+  "-1395400951": {
+    "description": "Huawei Adsl  Router",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "huawei-adsl--router"
+  },
+  "1601194732": {
+    "description": "Sophos Cyberoam Appliance",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sophos-cyberoam-appliance"
+  },
+  "-325082670": {
+    "description": "Lancom Systems",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "lancom-systems"
+  },
+  "-1050786453": {
+    "description": "Plesk",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "plesk"
+  },
+  "-1346447358": {
+    "description": "Tilginab Homegateway",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "tilginab-homegateway"
+  },
+  "1410610129": {
+    "description": "Supermicro Intelligent Management Ipmi",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "supermicro-intelligent-management-ipmi"
+  },
+  "-440644339": {
+    "description": "Zyxel Zywall Vpn50 Firmware",
+    "cpe": "cpe:2.3:o:zyxel:zywall_vpn50_firmware:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/zyxel/zyxel-firewall-panel.yaml",
+    "nuclei_name": "zyxel-zywall-vpn50-firmware"
+  },
+  "363324987": {
+    "description": "Dell Sonicwall",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dell-sonicwall"
+  },
+  "-1446794564": {
+    "description": "Ubiquiti Login Portals",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ubiquiti-login-portals"
+  },
+  "1045696447": {
+    "description": "Sophos User Portal",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sophos-user-portal"
+  },
+  "-297069493": {
+    "description": "Apache Tomcat",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "apache-tomcat"
+  },
+  "396533629": {
+    "description": "Openvpn",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "openvpn"
+  },
+  "1462981117": {
+    "description": "Cyberoam",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cyberoam"
+  },
+  "1772087922": {
+    "description": "Perkinelmer Processplus",
+    "cpe": "cpe:2.3:a:perkinelmer:processplus:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-6911.yaml",
+    "nuclei_name": "perkinelmer-processplus"
+  },
+  "1594377337": {
+    "description": "Technicolor",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "technicolor"
+  },
+  "165976831": {
+    "description": "Vodafone Technicolor",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "vodafone-technicolor"
+  },
+  "-1677255344": {
+    "description": "Ubnt Router Ui",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ubnt-router-ui"
+  },
+  "-359621743": {
+    "description": "Intelbras Wireless",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "intelbras-wireless"
+  },
+  "-677167908": {
+    "description": "Kerio Connect Webmail",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "kerio-connect-webmail"
+  },
+  "878647854": {
+    "description": "Big Ip",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "big-ip"
+  },
+  "442749392": {
+    "description": "Microsoft Owa",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "microsoft-owa"
+  },
+  "1405460984": {
+    "description": "Pfsense",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "pfsense"
+  },
+  "-271448102": {
+    "description": "Ikuai Networks",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ikuai-networks"
+  },
+  "31972968": {
+    "description": "Dlink Webcam",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dlink-webcam"
+  },
+  "970132176": {
+    "description": "3Cx",
+    "cpe": "cpe:2.3:a:3cx:3cx:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/3cx-phone-webclient-management-panel.yaml",
+    "nuclei_name": "3cx"
+  },
+  "-1119613926": {
+    "description": "Bluehost",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "bluehost"
+  },
+  "123821839": {
+    "description": "Sangfor",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sangfor"
+  },
+  "459900502": {
+    "description": "Zte Corporation Gateway Appliance",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "zte-corporation-gateway-appliance"
+  },
+  "-2069844696": {
+    "description": "Ruckus Wireless",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ruckus-wireless"
+  },
+  "-1607644090": {
+    "description": "Bitnami",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "bitnami"
+  },
+  "2141724739": {
+    "description": "Juniper Device Manager",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "juniper-device-manager"
+  },
+  "1835479497": {
+    "description": "Technicolor Gateway",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "technicolor-gateway"
+  },
+  "1278323681": {
+    "description": "Gitlab",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "gitlab"
+  },
+  "-1929912510": {
+    "description": "Netasq Secure Stormshield",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "netasq-secure-stormshield"
+  },
+  "-1255992602": {
+    "description": "Vmware Horizon",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "vmware-horizon"
+  },
+  "1895360511": {
+    "description": "Vmware Horizon",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "vmware-horizon"
+  },
+  "-991123252": {
+    "description": "Vmware Horizon",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "vmware-horizon"
+  },
+  "1642701741": {
+    "description": "Vmware Secure File Transfer",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "vmware-secure-file-transfer"
+  },
+  "-266008933": {
+    "description": "Sap Netweaver",
+    "cpe": "cpe:2.3:a:sap:netweaver:*:*:*:*:*:*:*",
+    "template": "http/cves/2016/CVE-2016-2389.yaml",
+    "nuclei_name": "sap-netweaver"
+  },
+  "-1967743928": {
+    "description": "Sap Id Service",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sap-id-service"
+  },
+  "1347937389": {
+    "description": "Sap Conversational Ai",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sap-conversational-ai"
+  },
+  "602431586": {
+    "description": "Palo Alto Login Portal",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "palo-alto-login-portal"
+  },
+  "-318947884": {
+    "description": "Palo Alto Networks",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "palo-alto-networks"
+  },
+  "1356662359": {
+    "description": "Outlook Web Application",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "outlook-web-application"
+  },
+  "1453890729": {
+    "description": "Webmin",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "webmin"
+  },
+  "-1814887000": {
+    "description": "Docker",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "docker"
+  },
+  "1937209448": {
+    "description": "Docker",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "docker"
+  },
+  "-1544605732": {
+    "description": "Amazon",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "amazon"
+  },
+  "716989053": {
+    "description": "Amazon",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "amazon"
+  },
+  "-1010568750": {
+    "description": "Phpmyadmin",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "phpmyadmin"
+  },
+  "-1240222446": {
+    "description": "Zhejiang Uniview Technologies",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "zhejiang-uniview-technologies"
+  },
+  "-986678507": {
+    "description": "Isp Manager",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "isp-manager"
+  },
+  "-1616143106": {
+    "description": "Axis Network Cameras",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "axis-network-cameras"
+  },
+  "-976235259": {
+    "description": "Roundcube Webmail",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "roundcube-webmail"
+  },
+  "768816037": {
+    "description": "Unifi Video Controller Airvision",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "unifi-video-controller-airvision"
+  },
+  "1015545776": {
+    "description": "Pfsense",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "pfsense"
+  },
+  "1838417872": {
+    "description": "Freebox Os",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "freebox-os"
+  },
+  "1188645141": {
+    "description": "Hxxps",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "hxxps"
+  },
+  "547282364": {
+    "description": "Keenetic",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "keenetic"
+  },
+  "-1571472432": {
+    "description": "Sierra Wireless Ace Manager Airlink",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sierra-wireless-ace-manager-airlink"
+  },
+  "149371702": {
+    "description": "Synology Diskstation",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "synology-diskstation"
+  },
+  "-1169314298": {
+    "description": "Instar Ip Cameras",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "instar-ip-cameras"
+  },
+  "-1038557304": {
+    "description": "Webmin",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "webmin"
+  },
+  "1307375944": {
+    "description": "Octoprint",
+    "cpe": "cpe:2.3:a:octoprint:octoprint:*:*:*:*:*:*:*",
+    "template": "http/iot/octoprint-3dprinter-detect.yaml",
+    "nuclei_name": "octoprint"
+  },
+  "1280907310": {
+    "description": "Webmin",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "webmin"
+  },
+  "1954835352": {
+    "description": "Vesta Hosting Control Panel",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "vesta-hosting-control"
+  },
+  "509789953": {
+    "description": "Farming Simulator Dedicated Server",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "farming-simulator-dedicated-server"
+  },
+  "-1933493443": {
+    "description": "Residential Gateway",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "residential-gateway"
+  },
+  "1993518473": {
+    "description": "Cpanel Login",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cpanel"
+  },
+  "-1477563858": {
+    "description": "Arris",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "arris"
+  },
+  "-895890586": {
+    "description": "Plex Server",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "plex-server"
+  },
+  "-1354933624": {
+    "description": "Dlink Webcam",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dlink-webcam"
+  },
+  "944969688": {
+    "description": "Deluge",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "deluge"
+  },
+  "479413330": {
+    "description": "Webmin",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "webmin"
+  },
+  "-435817905": {
+    "description": "Cambium Networks",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cambium-networks"
+  },
+  "-981606721": {
+    "description": "Plesk",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "plesk"
+  },
+  "833190513": {
+    "description": "Dahua Storm Ip Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dahua-storm-ip-camera"
+  },
+  "-1314864135": {
+    "description": "10",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "10"
+  },
+  "-652508439": {
+    "description": "Parallels Plesk Panel",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "parallels-plesk"
+  },
+  "-569941107": {
+    "description": "Fireware Watchguard",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "fireware-watchguard"
+  },
+  "1326164945": {
+    "description": "Shock&Innovation Netis Setup",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "shock&innovation-netis-setup"
+  },
+  "-1738184811": {
+    "description": "Cacaoweb",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cacaoweb"
+  },
+  "904434662": {
+    "description": "Loxone Automation",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "loxone-automation"
+  },
+  "905744673": {
+    "description": "Hp Printer",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "hp-printer"
+  },
+  "902521196": {
+    "description": "Netflix",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "netflix"
+  },
+  "-2063036701": {
+    "description": "Linksys Smart Wi Fi",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "linksys-smart-wi-fi"
+  },
+  "-1205024243": {
+    "description": "Lwip A Lightweight Tcp Ip Stack",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "lwip-a-lightweight-tcp-ip-stack"
+  },
+  "607846949": {
+    "description": "Hitron Technologies",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "hitron-technologies"
+  },
+  "1281253102": {
+    "description": "Dahua Storm Dvr",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dahua-storm-dvr"
+  },
+  "661332347": {
+    "description": "Mobotix Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "mobotix-camera"
+  },
+  "-520888198": {
+    "description": "Blue Iris Webcam",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "blue-iris-webcam"
+  },
+  "104189364": {
+    "description": "Vigor Router",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "vigor-router"
+  },
+  "1227052603": {
+    "description": "Alibaba Cloud Block Page",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "alibaba-cloud-block-page"
+  },
+  "252728887": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/dd-wrt-controlpanel-exposure.yaml",
+    "nuclei_name": "dd-wrt-control-panel---exposure"
+  },
+  "-1922044295": {
+    "description": "Mitel Micollab",
+    "cpe": "cpe:2.3:a:mitel:micollab:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/mitel-micollab-panel.yaml",
+    "nuclei_name": "mitel-micollab"
+  },
+  "1221759509": {
+    "description": "Dlink Webcam",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dlink-webcam"
+  },
+  "1037387972": {
+    "description": "Dlink Router",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dlink-router"
+  },
+  "-655683626": {
+    "description": "Paessler Prtg Network Monitor",
+    "cpe": "cpe:2.3:a:paessler:prtg_network_monitor:*:*:*:*:*:*:*",
+    "template": "http/cves/2018/CVE-2018-19410.yaml",
+    "nuclei_name": "paessler-prtg-network-monitor"
+  },
+  "1611729805": {
+    "description": "Elastic Database",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "elastic-database"
+  },
+  "1144925962": {
+    "description": "Dlink Webcam",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dlink-webcam"
+  },
+  "-1666561833": {
+    "description": "Wildfly",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "wildfly"
+  },
+  "804949239": {
+    "description": "Cisco Meraki Dashboard",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cisco-meraki-dashboard"
+  },
+  "-459291760": {
+    "description": "Workday",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "workday"
+  },
+  "1734609466": {
+    "description": "Justhost",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "justhost"
+  },
+  "-1507567067": {
+    "description": "Baidu Ip Error Page",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "baidu-ip-error-page"
+  },
+  "2006716043": {
+    "description": "Intelbras Sa",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "intelbras-sa"
+  },
+  "-1298108480": {
+    "description": "Yii Php Framework Default Favicon",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "yii-php-framework-default-favicon"
+  },
+  "1782271534": {
+    "description": "Truvision Nvr Interlogix",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "truvision-nvr-interlogix"
+  },
+  "603314": {
+    "description": "Redmine",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "redmine"
+  },
+  "-476231906": {
+    "description": "Phpmyadmin",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "phpmyadmin"
+  },
+  "-646322113": {
+    "description": "Cisco Rv110W Firmware",
+    "cpe": "cpe:2.3:o:cisco:rv110w_firmware:*:*:*:*:*:*:*",
+    "template": "http/cves/2019/CVE-2019-1898.yaml",
+    "nuclei_name": "cisco-rv110w-firmware"
+  },
+  "-629047854": {
+    "description": "Jetty ",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "jetty-"
+  },
+  "-1351901211": {
+    "description": "Luma Surveillance",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "luma-surveillance"
+  },
+  "-519765377": {
+    "description": "Parallels Plesk Panel",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "parallels-plesk"
+  },
+  "-2144363468": {
+    "description": "Hp Printer Server",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "hp-printer-server"
+  },
+  "-127886975": {
+    "description": "Metasploit",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "metasploit"
+  },
+  "1139788073": {
+    "description": "Metasploit",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "metasploit"
+  },
+  "-1235192469": {
+    "description": "Metasploit",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "metasploit"
+  },
+  "1876585825": {
+    "description": "Alibi Nvr",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "alibi-nvr"
+  },
+  "-1810847295": {
+    "description": "Sangfor",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sangfor"
+  },
+  "-291579889": {
+    "description": "Websockets Test Page Eg",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "websockets-test-page-eg"
+  },
+  "1629518721": {
+    "description": "Macos Server Apple",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "macos-server-apple"
+  },
+  "-986816620": {
+    "description": "Openrg",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "openrg"
+  },
+  "-299287097": {
+    "description": "Cisco Router",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cisco-router"
+  },
+  "-1926484046": {
+    "description": "Sangfor",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sangfor"
+  },
+  "-873627015": {
+    "description": "Herospeed Digital Technology Co",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "herospeed-digital-technology-co"
+  },
+  "2071993228": {
+    "description": "Nomadix Access Gateway",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "nomadix-access-gateway"
+  },
+  "516963061": {
+    "description": "Gitlab",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "gitlab"
+  },
+  "-38580010": {
+    "description": "Magento",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "magento"
+  },
+  "1490343308": {
+    "description": "Mk Auth",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "mk-auth"
+  },
+  "-632583950": {
+    "description": "Shoutcast Server",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "shoutcast-server"
+  },
+  "95271369": {
+    "description": "Fireeye",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "fireeye"
+  },
+  "1476335317": {
+    "description": "Fireeye",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "fireeye"
+  },
+  "-842192932": {
+    "description": "Fireeye",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "fireeye"
+  },
+  "105083909": {
+    "description": "Fireeye",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "fireeye"
+  },
+  "240606739": {
+    "description": "Fireeye",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "fireeye"
+  },
+  "2121539357": {
+    "description": "Fireeye",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "fireeye"
+  },
+  "-333791179": {
+    "description": "Adobe Campaign Classic",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "adobe-campaign-classic"
+  },
+  "-1437701105": {
+    "description": "Xampp",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "xampp"
+  },
+  "-676077969": {
+    "description": "Niagara Web Server",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "niagara-web-server"
+  },
+  "-2138771289": {
+    "description": "Technicolor",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "technicolor"
+  },
+  "711742418": {
+    "description": "Hitron Technologies Inc",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "hitron-technologies-inc"
+  },
+  "728788645": {
+    "description": "Ibm Notes",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ibm-notes"
+  },
+  "1436966696": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/barracuda-message-panel.yaml",
+    "nuclei_name": "barracuda-message-archiver---panel"
+  },
+  "86919334": {
+    "description": "Servicenow",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "servicenow"
+  },
+  "1211608009": {
+    "description": "Openfire Admin Console",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "openfire-admin-console"
+  },
+  "2059618623": {
+    "description": "Hp Ilo",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "hp-ilo"
+  },
+  "1975413433": {
+    "description": "Sunny Webbox",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sunny-webbox"
+  },
+  "943925975": {
+    "description": "Zyxel",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "zyxel"
+  },
+  "281559989": {
+    "description": "Huawei",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "huawei"
+  },
+  "-2145085239": {
+    "description": "Tenda Web Master",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "tenda-web-master"
+  },
+  "-1399433489": {
+    "description": "Prometheus Time Series Collection And Processing Server",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "prometheus-time-series-collection-and-processing-server"
+  },
+  "1786752597": {
+    "description": "Wdcp Cloud Host Management System",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "wdcp-cloud-host-management-system"
+  },
+  "90680708": {
+    "description": "Domoticz Home Automation",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "domoticz-home-automation"
+  },
+  "-1441956789": {
+    "description": "Tableau Server",
+    "cpe": null,
+    "template": "http/technologies/tableau-server-detect.yaml",
+    "nuclei_name": "tableau-server"
+  },
+  "-675839242": {
+    "description": "Openwrt Luci",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "openwrt-luci"
+  },
+  "1020814938": {
+    "description": "Ubiquiti Airos",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ubiquiti-airos"
+  },
+  "-766957661": {
+    "description": "Mdaemon Webmail",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "mdaemon-webmail"
+  },
+  "119741608": {
+    "description": "Teltonika",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "teltonika"
+  },
+  "1973665246": {
+    "description": "Entrolink",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "entrolink"
+  },
+  "74935566": {
+    "description": "Windriver Webserver",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "windriver-webserver"
+  },
+  "-1723752240": {
+    "description": "Microhard Systems",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "microhard-systems"
+  },
+  "-1807411396": {
+    "description": "Skype",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "skype"
+  },
+  "-1612496354": {
+    "description": "Teltonika",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "teltonika"
+  },
+  "1877797890": {
+    "description": "Eltex Router",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "eltex-router"
+  },
+  "-375623619": {
+    "description": "Bintec Elmeg",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "bintec-elmeg"
+  },
+  "1483097076": {
+    "description": "Syncthru Web Service Printers",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "syncthru-web-service-printers"
+  },
+  "1169183049": {
+    "description": "Boaserver",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "boaserver"
+  },
+  "1051648103": {
+    "description": "Securepoint",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "securepoint"
+  },
+  "-438482901": {
+    "description": "Moodle",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "moodle"
+  },
+  "-1492966240": {
+    "description": "Radix",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "radix"
+  },
+  "1466912879": {
+    "description": "Cradlepoint Technology Router",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cradlepoint-technology-router"
+  },
+  "-167656799": {
+    "description": "Drupal",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "drupal"
+  },
+  "-1593651747": {
+    "description": "Blackboard",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "blackboard"
+  },
+  "-895963602": {
+    "description": "Jupyter Notebook",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "jupyter-notebook"
+  },
+  "-972810761": {
+    "description": "Hostmonster Web Hosting",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "hostmonster-web-hosting"
+  },
+  "1703788174": {
+    "description": "D Link Router Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "d-link-router-network"
+  },
+  "225632504": {
+    "description": "Rocket Chat",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "rocket-chat"
+  },
+  "-1702393021": {
+    "description": "Mofinetwork",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "mofinetwork"
+  },
+  "892542951": {
+    "description": "Zabbix",
+    "cpe": "cpe:2.3:a:zabbix:zabbix:*:*:*:*:*:*:*",
+    "template": "http/cves/2016/CVE-2016-10134.yaml",
+    "nuclei_name": "zabbix"
+  },
+  "547474373": {
+    "description": "Totolink Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "totolink-network"
+  },
+  "-374235895": {
+    "description": "Ossia Provision Sr",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ossia-provision-sr"
+  },
+  "1544230796": {
+    "description": "Cpanel Login",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cpanel"
+  },
+  "517158172": {
+    "description": "D Link Router Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "d-link-router-network"
+  },
+  "462223993": {
+    "description": "Jeedom Home Automation",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "jeedom-home-automation"
+  },
+  "937999361": {
+    "description": "Jboss Application Server 7",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "jboss-application-server-7"
+  },
+  "1991562061": {
+    "description": "Niagara Web Server Tridium",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "niagara-web-server-tridium"
+  },
+  "812385209": {
+    "description": "Solarwinds Serv U Ftp Server",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "solarwinds-serv-u-ftp-server"
+  },
+  "1142227528": {
+    "description": "Aruba Virtual Controller",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "aruba-virtual-controller"
+  },
+  "-1153950306": {
+    "description": "Dell",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dell"
+  },
+  "72005642": {
+    "description": "Remobjects Sdk Remoting Sdk",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "remobjects-sdk-remoting-sdk"
+  },
+  "-484708885": {
+    "description": "Zyxel Zywall",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "zyxel-zywall"
+  },
+  "706602230": {
+    "description": "Visualsvn Server",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "visualsvn-server"
+  },
+  "-656811182": {
+    "description": "Jboss",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "jboss"
+  },
+  "-332324409": {
+    "description": "Starface Voip Software",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "starface-voip-software"
+  },
+  "-594256627": {
+    "description": "Netis Network Devices",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "netis-network-devices"
+  },
+  "-649378830": {
+    "description": "Whm",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "whm"
+  },
+  "97604680": {
+    "description": "Tandberg",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "tandberg"
+  },
+  "-1015932800": {
+    "description": "Ghost Cms",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ghost-cms"
+  },
+  "-194439630": {
+    "description": "Avtech Ip Surveillance Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "avtech-ip-surveillance-camera"
+  },
+  "129457226": {
+    "description": "Liferay Portal",
+    "cpe": "cpe:2.3:a:liferay:liferay_portal:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-7961.yaml",
+    "nuclei_name": "liferay-portal"
+  },
+  "-771764544": {
+    "description": "Parallels Plesk Panel",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "parallels-plesk"
+  },
+  "-617743584": {
+    "description": "Odoo",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "odoo"
+  },
+  "77044418": {
+    "description": "Polycom",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "polycom"
+  },
+  "980692677": {
+    "description": "Cake Php",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cake-php"
+  },
+  "476213314": {
+    "description": "Exacq",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "exacq"
+  },
+  "794809961": {
+    "description": "Checkpoint",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "checkpoint"
+  },
+  "1157789622": {
+    "description": "Ubiquiti Unms",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ubiquiti-unms"
+  },
+  "1244636413": {
+    "description": "Cpanel Login",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cpanel"
+  },
+  "1985721423": {
+    "description": "Worldclient For Mdaemon",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "worldclient-for-mdaemon"
+  },
+  "-1124868062": {
+    "description": "Netport Software Dsl",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "netport-software-dsl"
+  },
+  "-335242539": {
+    "description": "F5 Big Ip",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "f5-big-ip"
+  },
+  "2146763496": {
+    "description": "Mailcow Dockerized",
+    "cpe": null,
+    "template": "http/cves/2026/CVE-2026-40878.yaml",
+    "nuclei_name": "mailcow-dockerized"
+  },
+  "-1041180225": {
+    "description": "Qnap Nas Virtualization Station",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "qnap-nas-virtualization-station"
+  },
+  "-1319025408": {
+    "description": "Netgear",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "netgear"
+  },
+  "917966895": {
+    "description": "Gogs",
+    "cpe": "cpe:2.3:a:gogs:gogs:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/gogs-panel.yaml",
+    "nuclei_name": "gogs"
+  },
+  "512590457": {
+    "description": "Trendnet Ip Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "trendnet-ip-camera"
+  },
+  "1678170702": {
+    "description": "Asustor Data Master",
+    "cpe": "cpe:2.3:a:asustor:asustor_data_master:*:*:*:*:*:*:*",
+    "template": "http/cves/2018/CVE-2018-11511.yaml",
+    "nuclei_name": "asustor-data-master"
+  },
+  "-1466785234": {
+    "description": "Dahua",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dahua"
+  },
+  "-505448917": {
+    "description": "Discuz",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "discuz"
+  },
+  "255892555": {
+    "description": "Wdcp Cloud Host Management System",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "wdcp-cloud-host-management-system"
+  },
+  "1627330242": {
+    "description": "Joomla",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "joomla"
+  },
+  "-1935525788": {
+    "description": "Smartermail",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "smartermail"
+  },
+  "-12700016": {
+    "description": "Seafile",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "seafile"
+  },
+  "1770799630": {
+    "description": "Bintec Elmeg",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "bintec-elmeg"
+  },
+  "-137295400": {
+    "description": "Netgear Readynas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "netgear-readynas"
+  },
+  "-195508437": {
+    "description": "Ipecs",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ipecs"
+  },
+  "-2116540786": {
+    "description": "Bet365",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "bet365"
+  },
+  "-38705358": {
+    "description": "Reolink",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "reolink"
+  },
+  "-450254253": {
+    "description": "Idera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "idera"
+  },
+  "-1630354993": {
+    "description": "Proofpoint",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "proofpoint"
+  },
+  "-1678298769": {
+    "description": "Kerio Connect Webmail",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "kerio-connect-webmail"
+  },
+  "-35107086": {
+    "description": "Worldclient Mdaemon",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "worldclient-mdaemon"
+  },
+  "2055322029": {
+    "description": "Multilaser Ac1200 Re018 Firmware",
+    "cpe": "cpe:2.3:o:multilaser:ac1200_re018_firmware:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/multilaser-pro-setup.yaml",
+    "nuclei_name": "multilaser-ac1200-re018-firmware"
+  },
+  "-692947551": {
+    "description": "Ruijie Networks Login",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ruijie-networks"
+  },
+  "-1710631084": {
+    "description": "Askey Cable Modem",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "askey-cable-modem"
+  },
+  "89321398": {
+    "description": "Askey Cable Modem",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "askey-cable-modem"
+  },
+  "90066852": {
+    "description": "Jaws Web Server Ip Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "jaws-web-server-ip-camera"
+  },
+  "768231242": {
+    "description": "Jaws Web Server Ip Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "jaws-web-server-ip-camera"
+  },
+  "-421986013": {
+    "description": "Homegrown Website Hosting",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "homegrown-website-hosting"
+  },
+  "156312019": {
+    "description": "Technicolor Thomson Speedtouch Network Adsl",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "technicolor-thomson-speedtouch-network-adsl"
+  },
+  "-560297467": {
+    "description": "Dvr Korean",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dvr-korean"
+  },
+  "-1950415971": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/other/joomla-jlex-review-xss.yaml",
+    "nuclei_name": "joomla-jlex-review-6.0.1---cross-site-scripting"
+  },
+  "1842351293": {
+    "description": "Tp Link Network Device",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "tp-link-network-device"
+  },
+  "1433417005": {
+    "description": "Salesforce",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "salesforce"
+  },
+  "-632070065": {
+    "description": "Apache Haus",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "apache-haus"
+  },
+  "1103599349": {
+    "description": "Untangle",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "untangle"
+  },
+  "224536051": {
+    "description": "Shenzhen Coship Electronics",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "shenzhen-coship-electronics"
+  },
+  "1038500535": {
+    "description": "D Link Router Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "d-link-router-network"
+  },
+  "-355305208": {
+    "description": "D Link Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "d-link-camera"
+  },
+  "-267431135": {
+    "description": "Kibana",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "kibana"
+  },
+  "-759754862": {
+    "description": "Kibana",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "kibana"
+  },
+  "-1200737715": {
+    "description": "Kibana",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "kibana"
+  },
+  "75230260": {
+    "description": "Kibana",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "kibana"
+  },
+  "1668183286": {
+    "description": "Kibana",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "kibana"
+  },
+  "283740897": {
+    "description": "Intelbras Sa",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "intelbras-sa"
+  },
+  "1424295654": {
+    "description": "Icecast Streaming Media Server",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "icecast-streaming-media-server"
+  },
+  "1922032523": {
+    "description": "Nec Webpro",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "nec-webpro"
+  },
+  "-1654229048": {
+    "description": "Vivotek Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "vivotek-camera"
+  },
+  "-1414475558": {
+    "description": "Microsoft Iis",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "microsoft-iis"
+  },
+  "-1697334194": {
+    "description": "Univention Portal",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "univention-portal"
+  },
+  "-1424036600": {
+    "description": "Portainer Docker Management",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "portainer-docker-management"
+  },
+  "-831826827": {
+    "description": "Nos Router",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "nos-router"
+  },
+  "-759108386": {
+    "description": "Tongda",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "tongda"
+  },
+  "-1022206565": {
+    "description": "Crushftp",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-31161.yaml",
+    "nuclei_name": "crushftp"
+  },
+  "-1225484776": {
+    "description": "Endian Firewall",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "endian-firewall"
+  },
+  "-631002664": {
+    "description": "Kerio Controle Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/kerion-control-panel.yaml",
+    "nuclei_name": "kerio-controle-panel"
+  },
+  "2072198544": {
+    "description": "Ferozo Panel",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ferozo"
+  },
+  "-466504476": {
+    "description": "Kerio Control Firewall",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "kerio-control-firewall"
+  },
+  "1251810433": {
+    "description": "Cafe24 Korea",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cafe24-korea"
+  },
+  "1273982002": {
+    "description": "Mautic Open Source Marketing Automation",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "mautic-open-source-marketing-automation"
+  },
+  "-978656757": {
+    "description": "Netiaspot Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "netiaspot-network"
+  },
+  "916642917": {
+    "description": "Multilaser",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "multilaser"
+  },
+  "575613323": {
+    "description": "Canvas Lms Learning Management",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "canvas-lms-learning-management"
+  },
+  "1726027799": {
+    "description": "Ibm Server",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ibm-server"
+  },
+  "-587741716": {
+    "description": "Adb Broadband Spa Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "adb-broadband-spa-network"
+  },
+  "-360566773": {
+    "description": "Arris Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "arris-network"
+  },
+  "-884776764": {
+    "description": "Huawei Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "huawei-network"
+  },
+  "929825723": {
+    "description": "Wampserver",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "wampserver"
+  },
+  "240136437": {
+    "description": "Seagate Technology Nas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "seagate-technology-nas"
+  },
+  "1911253822": {
+    "description": "Upc Ceska Republica Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "upc-ceska-republica-network"
+  },
+  "-393788031": {
+    "description": "Flussonic Video Streaming",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "flussonic-video-streaming"
+  },
+  "366524387": {
+    "description": "Joomla",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "joomla"
+  },
+  "443944613": {
+    "description": "Wampserver",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "wampserver"
+  },
+  "1953726032": {
+    "description": "Metabase",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "metabase"
+  },
+  "-2031183903": {
+    "description": "D Link Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "d-link-network"
+  },
+  "545827989": {
+    "description": "Mobileiron",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "mobileiron"
+  },
+  "967636089": {
+    "description": "Mobileiron Sentry",
+    "cpe": "cpe:2.3:a:mobileiron:sentry:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/mobileiron-sentry.yaml",
+    "nuclei_name": "mobileiron-sentry"
+  },
+  "362091310": {
+    "description": "Ivanti Endpoint Manager Mobile",
+    "cpe": "cpe:2.3:a:ivanti:endpoint_manager_mobile:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-35082.yaml",
+    "nuclei_name": "ivanti-endpoint-manager-mobile"
+  },
+  "2086228042": {
+    "description": "Mobileiron",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "mobileiron"
+  },
+  "-1588746893": {
+    "description": "Communigate",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "communigate"
+  },
+  "1427976651": {
+    "description": "Zte Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "zte-network"
+  },
+  "1648531157": {
+    "description": "Infinet Wireless Wanflex Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "infinet-wireless-wanflex-network"
+  },
+  "938616453": {
+    "description": "Mersive Solstice",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "mersive-solstice"
+  },
+  "1632780968": {
+    "description": "Universit\u00e9 Toulouse 1 Capitole",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "universit\u00e9-toulouse-1-capitole"
+  },
+  "2068154487": {
+    "description": "Digium Switchvox",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "digium-switchvox"
+  },
+  "-1788112745": {
+    "description": "Powermta Monitoring",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "powermta-monitoring"
+  },
+  "-644617577": {
+    "description": "Smartlang",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "smartlang"
+  },
+  "-1822098181": {
+    "description": "Checkpoint Gaia",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "checkpoint-gaia"
+  },
+  "2127152956": {
+    "description": "Mailwizz",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "mailwizz"
+  },
+  "1064742722": {
+    "description": "Rabbitmq",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "rabbitmq"
+  },
+  "-693082538": {
+    "description": "Openmediavault Nas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "openmediavault-nas"
+  },
+  "1941381095": {
+    "description": "Openwrt Luci",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "openwrt-luci"
+  },
+  "903086190": {
+    "description": "Honeywell",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "honeywell"
+  },
+  "829321644": {
+    "description": "Bomgar Support Portal",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "bomgar-support-portal"
+  },
+  "-1442789563": {
+    "description": "Nuxt Js",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "nuxt-js"
+  },
+  "-2140379067": {
+    "description": "Roundcube Webmail",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "roundcube-webmail"
+  },
+  "-1897829998": {
+    "description": "D Link Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "d-link-camera"
+  },
+  "1047213685": {
+    "description": "Netgear Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "netgear-network"
+  },
+  "1485257654": {
+    "description": "Sonarqube",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sonarqube"
+  },
+  "-299324825": {
+    "description": "Lupus Electronics Xt",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "lupus-electronics-xt"
+  },
+  "-1162730477": {
+    "description": "Vanderbilt Spc",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "vanderbilt-spc"
+  },
+  "-1268095485": {
+    "description": "Vzpp Plesk",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "vzpp-plesk"
+  },
+  "1118684072": {
+    "description": "Baidu",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "baidu"
+  },
+  "-1616115760": {
+    "description": "Owncloud",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "owncloud"
+  },
+  "-2054889066": {
+    "description": "Sentora",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sentora"
+  },
+  "1333537166": {
+    "description": "Alfresco",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "alfresco"
+  },
+  "-373674173": {
+    "description": "Digital Keystone Dk",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "digital-keystone-dk"
+  },
+  "-106646451": {
+    "description": "Wispr Airlan",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "wispr-airlan"
+  },
+  "1235070469": {
+    "description": "Synology Vpn Plus",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "synology-vpn-plus"
+  },
+  "2063428236": {
+    "description": "Sentry",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sentry"
+  },
+  "15831193": {
+    "description": "Watchguard",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "watchguard"
+  },
+  "-956471263": {
+    "description": "Web Client Pro",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "web-client-pro"
+  },
+  "-1452159623": {
+    "description": "Tecvoz",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "tecvoz"
+  },
+  "99432374": {
+    "description": "Mdaemon Remote Administration",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "mdaemon-remote-administration"
+  },
+  "727253975": {
+    "description": "Paradox Ip Module",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "paradox-ip-module"
+  },
+  "-630493013": {
+    "description": "Dokuwiki",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dokuwiki"
+  },
+  "552597979": {
+    "description": "Sails",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sails"
+  },
+  "774252049": {
+    "description": "Fastpanel Hosting",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "fastpanel-hosting"
+  },
+  "-329747115": {
+    "description": "C Lodop",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "c-lodop"
+  },
+  "1262005940": {
+    "description": "Jamf",
+    "cpe": "cpe:2.3:a:jamf:jamf:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/jamf-panel.yaml",
+    "nuclei_name": "jamf"
+  },
+  "979634648": {
+    "description": "Struxureware Schneider Electric",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "struxureware-schneider-electric"
+  },
+  "475379699": {
+    "description": "Axcient Replibit Management Server",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "axcient-replibit-management-server"
+  },
+  "-878891718": {
+    "description": "Twonky Server Media Streaming",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "twonky-server-media-streaming"
+  },
+  "-2125083197": {
+    "description": "Windows Azure",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "windows-azure"
+  },
+  "-1151675028": {
+    "description": "Isp Manager Web Hosting Panel",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "isp-manager-web-hosting"
+  },
+  "1248917303": {
+    "description": "Jupyterhub",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "jupyterhub"
+  },
+  "-1908556829": {
+    "description": "Centurylink Modem Gui Login Eg",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "centurylink-modem-gui-login-eg"
+  },
+  "1059329877": {
+    "description": "Tecvoz",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "tecvoz"
+  },
+  "-1148190371": {
+    "description": "Opnsense",
+    "cpe": null,
+    "template": "http/exposed-panels/opnsense-panel.yaml",
+    "nuclei_name": "opnsense"
+  },
+  "1467395679": {
+    "description": "Ligowave Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ligowave-network"
+  },
+  "-1528414776": {
+    "description": "Rumpus",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "rumpus"
+  },
+  "-2117390767": {
+    "description": "Spiceworks Panel",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "spiceworks"
+  },
+  "-1944119648": {
+    "description": "Teamcity",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "teamcity"
+  },
+  "-1748763891": {
+    "description": "Instar Full Hd Ip Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "instar-full-hd-ip-camera"
+  },
+  "251106693": {
+    "description": "Gpon Home Gateway",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "gpon-home-gateway"
+  },
+  "-1779611449": {
+    "description": "Alienvault",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "alienvault"
+  },
+  "-1745552996": {
+    "description": "Arbor Networks",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "arbor-networks"
+  },
+  "-1275148624": {
+    "description": "Accrisoft",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "accrisoft"
+  },
+  "-178685903": {
+    "description": "Yasni",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "yasni"
+  },
+  "-43161126": {
+    "description": "Slack",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "slack"
+  },
+  "671221099": {
+    "description": "Innovaphone",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "innovaphone"
+  },
+  "-10974981": {
+    "description": "Shinobi Cctv",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "shinobi-cctv"
+  },
+  "1274078387": {
+    "description": "Tp Link Network Device",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "tp-link-network-device"
+  },
+  "-336242473": {
+    "description": "Siemens Ozw772",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "siemens-ozw772"
+  },
+  "882208493": {
+    "description": "Lantronix Spider",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "lantronix-spider"
+  },
+  "-687783882": {
+    "description": "Claimtime Ramsell Public Health Safety",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "claimtime-ramsell-public-health-safety"
+  },
+  "-805544463": {
+    "description": "Clawdbot Control Panel",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "clawdbot-control"
+  },
+  "-590892202": {
+    "description": "Surfilter Ssl Vpn Portal",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "surfilter-ssl-vpn-portal"
+  },
+  "-50306417": {
+    "description": "Kyocera D Copia253Mf Plus Firmware",
+    "cpe": "cpe:2.3:o:kyocera:d-copia253mf_plus_firmware:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-23575.yaml",
+    "nuclei_name": "kyocera-d-copia253mf-plus-firmware"
+  },
+  "784872924": {
+    "description": "Lucee",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "lucee"
+  },
+  "1135165421": {
+    "description": "Ricoh",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ricoh"
+  },
+  "926501571": {
+    "description": "Handle Proxy",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "handle-proxy"
+  },
+  "579239725": {
+    "description": "Metasploit",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "metasploit"
+  },
+  "-689902428": {
+    "description": "Iomega Nas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "iomega-nas"
+  },
+  "-600508822": {
+    "description": "Iomega Nas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "iomega-nas"
+  },
+  "656868270": {
+    "description": "Iomega Nas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "iomega-nas"
+  },
+  "-2056503929": {
+    "description": "Iomega Nas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "iomega-nas"
+  },
+  "-1656695885": {
+    "description": "Iomega Nas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "iomega-nas"
+  },
+  "331870709": {
+    "description": "Iomega Nas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "iomega-nas"
+  },
+  "1241049726": {
+    "description": "Iomega Nas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "iomega-nas"
+  },
+  "998138196": {
+    "description": "Iomega Nas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "iomega-nas"
+  },
+  "322531336": {
+    "description": "Iomega Nas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "iomega-nas"
+  },
+  "-401934945": {
+    "description": "Iomega Nas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "iomega-nas"
+  },
+  "-613216179": {
+    "description": "Iomega Nas",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "iomega-nas"
+  },
+  "-276759139": {
+    "description": "Chef Automate",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "chef-automate"
+  },
+  "1862132268": {
+    "description": "Gargoyle Router Management Utility",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "gargoyle-router-management-utility"
+  },
+  "-1738727418": {
+    "description": "Keepitsafe Management Console",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "keepitsafe-management-console"
+  },
+  "-368490461": {
+    "description": "Entronix Energy Management Platform",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "entronix-energy-management-platform"
+  },
+  "1836828108": {
+    "description": "Openproject",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "openproject"
+  },
+  "-1775553655": {
+    "description": "Unified Management Console Polycom",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "unified-management-console-polycom"
+  },
+  "381100274": {
+    "description": "Moxapass Iologik Remote Ethernet Io Server",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "moxapass-iologik-remote-ethernet-io-server"
+  },
+  "2124459909": {
+    "description": "Rejetto Http File Server",
+    "cpe": "cpe:2.3:a:rejetto:http_file_server:*:*:*:*:*:*:*",
+    "template": "http/cves/2014/CVE-2014-6287.yaml",
+    "nuclei_name": "rejetto-http-file-server"
+  },
+  "731374291": {
+    "description": "Hfs Http File Server",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "hfs-http-file-server"
+  },
+  "-335153896": {
+    "description": "Traccar Gps Tracking",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "traccar-gps-tracking"
+  },
+  "896412703": {
+    "description": "Iw",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "iw"
+  },
+  "191654058": {
+    "description": "Wordpress Under Construction Icon",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "wordpress-under-construction-icon"
+  },
+  "-342262483": {
+    "description": "Combivox",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "combivox"
+  },
+  "5542029": {
+    "description": "Netcomwireless Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "netcomwireless-network"
+  },
+  "1552860581": {
+    "description": "Elastic Database",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "elastic-database"
+  },
+  "1174841451": {
+    "description": "Drupal",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "drupal"
+  },
+  "-1093172228": {
+    "description": "Truvision Nvr",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "truvision-nvr"
+  },
+  "-1688698891": {
+    "description": "Spamexperts",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "spamexperts"
+  },
+  "-1546574541": {
+    "description": "Sonatype Nexus Repository Manager",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sonatype-nexus-repository-manager"
+  },
+  "-256828986": {
+    "description": "Idirect Canada Network Management",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "idirect-canada-network-management"
+  },
+  "1966198264": {
+    "description": "Openerp Now Known As Odoo",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "openerp-now-known-as-odoo"
+  },
+  "2099342476": {
+    "description": "Open Journal Systems",
+    "cpe": "cpe:2.3:a:openjournalsystems:open_journal_systems:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/installer/ojs-installer.yaml",
+    "nuclei_name": "open-journal-systems"
+  },
+  "541087742": {
+    "description": "Liquidfiles",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "liquidfiles"
+  },
+  "1906448386": {
+    "description": "Liquidfiles",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "liquidfiles"
+  },
+  "-882760066": {
+    "description": "Zyxel Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "zyxel-network"
+  },
+  "16202868": {
+    "description": "Universal Devices Ud",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "universal-devices-ud"
+  },
+  "987967490": {
+    "description": "Huawei Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "huawei-network"
+  },
+  "-647318973": {
+    "description": "Gm77",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "gm77"
+  },
+  "-1583478052": {
+    "description": "Okazik",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "okazik"
+  },
+  "1969970750": {
+    "description": "Gitea",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "gitea"
+  },
+  "-1734573358": {
+    "description": "Tc Group",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "tc-group"
+  },
+  "-1589842876": {
+    "description": "Deluge Web Ui",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "deluge-web-ui"
+  },
+  "1822002133": {
+    "description": "\u767b\u5f55 Amh",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "\u767b\u5f55-amh"
+  },
+  "-2006308185": {
+    "description": "Otrs Open Ticket Request System",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "otrs-open-ticket-request-system"
+  },
+  "-1702769256": {
+    "description": "Bosch Security Systems Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "bosch-security-systems-camera"
+  },
+  "321591353": {
+    "description": "Node Red",
+    "cpe": "cpe:2.3:a:nodered:node-red:*:*:*:*:*:*:*",
+    "template": "http/default-logins/node-red/nodered-default-login.yaml",
+    "nuclei_name": "node-red"
+  },
+  "-923693877": {
+    "description": "Motioneye Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "motioneye-camera"
+  },
+  "-1547576879": {
+    "description": "Saia Burgess Controls Pcd",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "saia-burgess-controls-pcd"
+  },
+  "1479202414": {
+    "description": "Arcadyan O2 Box Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "arcadyan-o2-box-network"
+  },
+  "1081719753": {
+    "description": "D Link Network",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "d-link-network"
+  },
+  "-166151761": {
+    "description": "Abilis Network Automation",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "abilis-network-automation"
+  },
+  "-1231681737": {
+    "description": "Ghost Cms",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ghost-cms"
+  },
+  "321909464": {
+    "description": "Vmware Workspace One Uem",
+    "cpe": "cpe:2.3:a:vmware:workspace_one_uem:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/workspace-one-uem-ssp.yaml",
+    "nuclei_name": "vmware-workspace-one-uem"
+  },
+  "-1153873472": {
+    "description": "Airwatch",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "airwatch"
+  },
+  "1095915848": {
+    "description": "Airwatch",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "airwatch"
+  },
+  "788771792": {
+    "description": "Airwatch",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "airwatch"
+  },
+  "-1863663974": {
+    "description": "Airwatch",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "airwatch"
+  },
+  "-1267819858": {
+    "description": "Keyhelp Keyweb Ag",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "keyhelp-keyweb-ag"
+  },
+  "726817668": {
+    "description": "Keyhelp Keyweb Ag",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "keyhelp-keyweb-ag"
+  },
+  "-1474875778": {
+    "description": "Glpi",
+    "cpe": "cpe:2.3:a:glpi-project:glpi:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-11034.yaml",
+    "nuclei_name": "glpi"
+  },
+  "5471989": {
+    "description": "Netcom Technology",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "netcom"
+  },
+  "-1457536113": {
+    "description": "Cradlepoint",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cradlepoint"
+  },
+  "-736276076": {
+    "description": "Myasp",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "myasp"
+  },
+  "-1343070146": {
+    "description": "Intelbras Sa",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "intelbras-sa"
+  },
+  "538585915": {
+    "description": "Lenel",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "lenel"
+  },
+  "-625364318": {
+    "description": "Okofen Pellematic",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "okofen-pellematic"
+  },
+  "1117165781": {
+    "description": "Simplehelp Remote Support",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "simplehelp-remote-support"
+  },
+  "-1067420240": {
+    "description": "Graphql",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "graphql"
+  },
+  "-1465479343": {
+    "description": "Dnnsoftware Dotnetnuke",
+    "cpe": "cpe:2.3:a:dnnsoftware:dotnetnuke:*:*:*:*:*:*:*",
+    "template": "http/cves/2025/CVE-2025-52488.yaml",
+    "nuclei_name": "dnnsoftware-dotnetnuke"
+  },
+  "1232159009": {
+    "description": "Apple",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "apple"
+  },
+  "1382324298": {
+    "description": "Apple",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "apple"
+  },
+  "-1498185948": {
+    "description": "Apple",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "apple"
+  },
+  "483383992": {
+    "description": "Ispconfig",
+    "cpe": "cpe:2.3:a:ispconfig:ispconfig:*:*:*:*:*:*:*",
+    "template": "http/default-logins/ispconfig/ispconfig-hcp-default-login.yaml",
+    "nuclei_name": "ispconfig"
+  },
+  "-1249852061": {
+    "description": "Microsoft Outlook",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "microsoft-outlook"
+  },
+  "999357577": {
+    "description": "Hikvision Ds 2Cd2026G2 Iu\\/Sl Firmware",
+    "cpe": "cpe:2.3:o:hikvision:ds-2cd2026g2-iu\\/sl_firmware:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-36260.yaml",
+    "nuclei_name": "hikvision-ds-2cd2026g2-iu\\/sl-firmware"
+  },
+  "492290497": {
+    "description": "Possible Ip Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "possible-ip-camera"
+  },
+  "400100893": {
+    "description": "Dvr",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "dvr"
+  },
+  "983384876": {
+    "description": "One Identity Password Manager",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "one-identity-password-manager"
+  },
+  "-1445519482": {
+    "description": "Kaseya Virtual System Administrator",
+    "cpe": "cpe:2.3:a:kaseya:virtual_system_administrator:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-30116.yaml",
+    "nuclei_name": "kaseya-virtual-system-administrator"
+  },
+  "1167011145": {
+    "description": "Opensns",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "opensns"
+  },
+  "-1000719429": {
+    "description": "Spamsniper",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "spamsniper"
+  },
+  "-41369781": {
+    "description": "Selea Anpr Camera",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "selea-anpr-camera"
+  },
+  "-656528622": {
+    "description": "Selea Carplateserver",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "selea-carplateserver"
+  },
+  "-1650202746": {
+    "description": "Kevinlab",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "kevinlab"
+  },
+  "-521603470": {
+    "description": "Cisco Ucs",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "cisco-ucs"
+  },
+  "-1250474341": {
+    "description": "Vmware Identity Manager",
+    "cpe": "cpe:2.3:a:vmware:identity_manager:*:*:*:*:*:*:*",
+    "template": "http/cves/2022/CVE-2022-31656.yaml",
+    "nuclei_name": "vmware-identity-manager"
+  },
+  "331817455": {
+    "description": "Mspcontrol",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "mspcontrol"
+  },
+  "-1698328762": {
+    "description": "Ionic",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ionic"
+  },
+  "-1238669242": {
+    "description": "Tufin Securetrack",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "tufin-securetrack"
+  },
+  "1398055326": {
+    "description": "Wso2 Api Manager",
+    "cpe": "cpe:2.3:a:wso2:api_manager:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-24589.yaml",
+    "nuclei_name": "wso2-api-manager"
+  },
+  "-2015389528": {
+    "description": "Synapse Mobility",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "synapse-mobility"
+  },
+  "1614287628": {
+    "description": "Gradle Enterprise",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "gradle-enterprise"
+  },
+  "2130463260": {
+    "description": "Kubernetes Operational View",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "kubernetes-operational-view"
+  },
+  "464587962": {
+    "description": "Rancher",
+    "cpe": "cpe:2.3:a:rancher:rancher:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/rancher-dashboard.yaml",
+    "nuclei_name": "rancher"
+  },
+  "902188936": {
+    "description": "Emby",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "emby"
+  },
+  "1624375939": {
+    "description": "Synacor Zimbra Collaboration Suite",
+    "cpe": "cpe:2.3:a:synacor:zimbra_collaboration_suite:*:*:*:*:*:*:*",
+    "template": "javascript/cves/2024/CVE-2024-45519.yaml",
+    "nuclei_name": "synacor-zimbra-collaboration-suite"
+  },
+  "1841044852": {
+    "description": "Ict Protege Wx",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "ict-protege-wx"
+  },
+  "-994319624": {
+    "description": "Coverity",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "coverity"
+  },
+  "-1261322577": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/technologies/aqua-enterprise-detect.yaml",
+    "nuclei_name": "aqua-enterprise"
+  },
+  "-1054477011": {
+    "description": "Leica Refworx",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "leica-refworx"
+  },
+  "-2024949122": {
+    "description": "Liferay",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "liferay"
+  },
+  "1484947000": {
+    "description": "Fortra Goanywhere Managed File Transfer",
+    "cpe": "cpe:2.3:a:fortra:goanywhere_managed_file_transfer:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-0669.yaml",
+    "nuclei_name": "fortra-goanywhere-managed-file-transfer"
+  },
+  "-1252041730": {
+    "description": "Vue",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "vue"
+  },
+  "-830586692": {
+    "description": "Sophos Email Appliance",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sophos-email-appliance"
+  },
+  "557327884": {
+    "description": "Temporal",
+    "cpe": "cpe:2.3:a:temporal:temporal:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/unauth-temporal-web-ui.yaml",
+    "nuclei_name": "temporal"
+  },
+  "431627549": {
+    "description": "Snipe It",
+    "cpe": "cpe:2.3:a:snipeitapp:snipe-it:*:*:*:*:*:*:*",
+    "template": "http/technologies/snipeit-panel.yaml",
+    "nuclei_name": "snipe-it"
+  },
+  "-1893514038": {
+    "description": "Rsshub",
+    "cpe": "cpe:2.3:a:rsshub:rsshub:*:*:*:*:*:*:*",
+    "template": "http/technologies/rsshub-detect.yaml",
+    "nuclei_name": "rsshub"
+  },
+  "-1101206929": {
+    "description": "Secui Waf Panel",
+    "cpe": null,
+    "template": "http/technologies/secui-waf-detect.yaml",
+    "nuclei_name": "secui-waf-panel"
+  },
+  "-1383463717": {
+    "description": "Iparapheur",
+    "cpe": null,
+    "template": "http/technologies/iparapheur-detect.yaml",
+    "nuclei_name": "iparapheur"
+  },
+  "419828698": {
+    "description": "Monstra",
+    "cpe": "cpe:2.3:a:monstra:monstra:*:*:*:*:*:*:*",
+    "template": "http/cves/2018/CVE-2018-11473.yaml",
+    "nuclei_name": "monstra"
+  },
+  "635899646": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/technologies/silverback-detect.yaml",
+    "nuclei_name": "silverback-mdm---detection"
+  },
+  "1781653957": {
+    "description": "Limesurvey",
+    "cpe": "cpe:2.3:a:limesurvey:limesurvey:*:*:*:*:*:*:*",
+    "template": "http/technologies/limesurvey-detect.yaml",
+    "nuclei_name": "limesurvey"
+  },
+  "81586312": {
+    "description": "Jenkins",
+    "cpe": "cpe:2.3:a:jenkins:jenkins:*:*:*:*:*:*:*",
+    "template": "javascript/cves/2024/CVE-2024-23897.yaml",
+    "nuclei_name": "jenkins"
+  },
+  "-1529860313": {
+    "description": "Kolide Fleet",
+    "cpe": "cpe:2.3:a:kolide:fleet:*:*:*:*:*:*:*",
+    "template": "http/technologies/osquery-fleet-detect.yaml",
+    "nuclei_name": "kolide-fleet"
+  },
+  "407286339": {
+    "description": "Opentsdb",
+    "cpe": "cpe:2.3:a:opentsdb:opentsdb:*:*:*:*:*:*:*",
+    "template": "http/exposures/logs/opentsdb-status.yaml",
+    "nuclei_name": "opentsdb"
+  },
+  "-234335289": {
+    "description": "Softwareag Webmethods",
+    "cpe": "cpe:2.3:a:softwareag:webmethods:*:*:*:*:*:*:*",
+    "template": "http/default-logins/webmethod/webmethod-integration-default-login.yaml",
+    "nuclei_name": "softwareag-webmethods"
+  },
+  "1199592666": {
+    "description": "Structurizr On Premises Installation",
+    "cpe": "cpe:2.3:a:structurizr:on-premises_installation:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-5556.yaml",
+    "nuclei_name": "structurizr-on-premises-installation"
+  },
+  "-670975485": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/default-logins/emqx/emqx-default-login.yaml",
+    "nuclei_name": "emqx-default-admin"
+  },
+  "2134367771": {
+    "description": "Fsmlabs Timekeeper",
+    "cpe": "cpe:2.3:a:fsmlabs:timekeeper:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-31465.yaml",
+    "nuclei_name": "fsmlabs-timekeeper"
+  },
+  "11794165": {
+    "description": "Ctrip Apollo",
+    "cpe": "cpe:2.3:a:ctrip:apollo:*:*:*:*:*:*:*",
+    "template": "http/default-logins/apollo/apollo-default-login.yaml",
+    "nuclei_name": "ctrip-apollo"
+  },
+  "1691956220": {
+    "description": "Xuxueli Xxl Job",
+    "cpe": "cpe:2.3:a:xuxueli:xxl-job:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-23814.yaml",
+    "nuclei_name": "xuxueli-xxl-job"
+  },
+  "-977323269": {
+    "description": "Voidtools Everything",
+    "cpe": "cpe:2.3:a:voidtools:everything:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/everything-listing.yaml",
+    "nuclei_name": "voidtools-everything"
+  },
+  "450899026": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/jupyter-lab-unauth.yaml",
+    "nuclei_name": "jupyter-lab---unauthenticated-access"
+  },
+  "1052926265": {
+    "description": "Filebrowser",
+    "cpe": "cpe:2.3:a:filebrowser:filebrowser:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/filebrowser-login-panel.yaml",
+    "nuclei_name": "filebrowser"
+  },
+  "969374472": {
+    "description": "Rethinkdb Administration Console",
+    "cpe": null,
+    "template": "http/misconfiguration/rethinkdb-admin-console.yaml",
+    "nuclei_name": "rethinkdb-administration-console"
+  },
+  "24048806": {
+    "description": "Apache Doris",
+    "cpe": "cpe:2.3:a:apache:doris:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/doris-panel.yaml",
+    "nuclei_name": "apache-doris"
+  },
+  "587330928": {
+    "description": "Apache Impala",
+    "cpe": "cpe:2.3:a:apache:impala:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/apache-impala.yaml",
+    "nuclei_name": "apache-impala"
+  },
+  "-1117549627": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/unauth-fastvue-dashboard.yaml",
+    "nuclei_name": "fastvue-dashboard-panel---unauthenticated"
+  },
+  "-1478287554": {
+    "description": "Teslamate",
+    "cpe": "cpe:2.3:a:teslamate_project:teslamate:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/teslamate-unauth-access.yaml",
+    "nuclei_name": "teslamate"
+  },
+  "932345713": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/prometheus-promtail.yaml",
+    "nuclei_name": "prometheus-promtail---exposure"
+  },
+  "-374133142": {
+    "description": "Flower",
+    "cpe": "cpe:2.3:a:flower_project:flower:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/unauth-celery-flower.yaml",
+    "nuclei_name": "flower"
+  },
+  "-1373456171": {
+    "description": "Github Enterprise Server",
+    "cpe": "cpe:2.3:a:github:enterprise_server:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/installer/setup-github-enterprise.yaml",
+    "nuclei_name": "github-enterprise-server"
+  },
+  "1550906681": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/openbmcs/openbmcs-secret-disclosure.yaml",
+    "nuclei_name": "openbmcs-2.4---information-disclosure"
+  },
+  "-347188002": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/installer/acunetix-360-installer.yaml",
+    "nuclei_name": "acunetix-360-installer"
+  },
+  "538583492": {
+    "description": "Clipbucket",
+    "cpe": "cpe:2.3:a:clip-bucket:clipbucket:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/installer/clipbucket-installer.yaml",
+    "nuclei_name": "clipbucket"
+  },
+  "-2115208104": {
+    "description": "Bitrix24",
+    "cpe": "cpe:2.3:a:bitrix24:bitrix24:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/installer/bitrix24-installer.yaml",
+    "nuclei_name": "bitrix24"
+  },
+  "-1575154882": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/installer/netsparker-enterprise-installer.yaml",
+    "nuclei_name": "netsparker-enterprise-installer"
+  },
+  "-1595726841": {
+    "description": "Acenet Acereporter Report Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/acenet-panel.yaml",
+    "nuclei_name": "acenet-acereporter-report-panel"
+  },
+  "-1298131932": {
+    "description": "Jishenghua Jsherp",
+    "cpe": "cpe:2.3:a:jishenghua:jsherp:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/jsherp-boot-panel.yaml",
+    "nuclei_name": "jishenghua-jsherp"
+  },
+  "965982073": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/ibm-openadmin-panel.yaml",
+    "nuclei_name": "ibm-openadmin-tool"
+  },
+  "-81573405": {
+    "description": "Iris Isams",
+    "cpe": "cpe:2.3:a:iris:isams:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/isams-panel.yaml",
+    "nuclei_name": "iris-isams"
+  },
+  "-749942143": {
+    "description": "Sensu By Sumo Logic Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/sensu-panel.yaml",
+    "nuclei_name": "sensu-by-sumo-logic-login-panel"
+  },
+  "-850502287": {
+    "description": "Buddy Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/buddy-panel.yaml",
+    "nuclei_name": "buddy-panel"
+  },
+  "824580113": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/tup-openframe.yaml",
+    "nuclei_name": "t-up-openframe"
+  },
+  "1653394551": {
+    "description": "Dahuasecurity Sd22204Db Gny W",
+    "cpe": "cpe:2.3:h:dahuasecurity:sd22204db-gny-w:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/dahua-web-panel.yaml",
+    "nuclei_name": "dahuasecurity-sd22204db-gny-w"
+  },
+  "-741491222": {
+    "description": "Horde Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/horde-login-panel.yaml",
+    "nuclei_name": "horde-login-panel"
+  },
+  "-919788577": {
+    "description": "Hashicorp Vault",
+    "cpe": "cpe:2.3:a:hashicorp:vault:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/vault-panel.yaml",
+    "nuclei_name": "hashicorp-vault"
+  },
+  "816588900": {
+    "description": "Apache Shardingsphere Elasticjob Ui",
+    "cpe": "cpe:2.3:a:apache:shardingsphere_elasticjob-ui:*:*:*:*:*:*:*",
+    "template": "http/cves/2022/CVE-2022-22733.yaml",
+    "nuclei_name": "apache-shardingsphere-elasticjob-ui"
+  },
+  "-1264095219": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/openbullet2-panel.yaml",
+    "nuclei_name": "openbullet-2"
+  },
+  "2104916232": {
+    "description": "Horde Webmail Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/horde-webmail-login.yaml",
+    "nuclei_name": "horde-webmail-login-panel"
+  },
+  "540706145": {
+    "description": "Piwigo",
+    "cpe": "cpe:2.3:a:piwigo:piwigo:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-37270.yaml",
+    "nuclei_name": "piwigo"
+  },
+  "1198579728": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/dbgate-unauth-rce.yaml",
+    "nuclei_name": "dbgate-web-client---unauthenticated-remote-command-execution"
+  },
+  "305412257": {
+    "description": "Eventum",
+    "cpe": "cpe:2.3:a:eventum_project:eventum:*:*:*:*:*:*:*",
+    "template": "http/cves/2018/CVE-2018-16761.yaml",
+    "nuclei_name": "eventum"
+  },
+  "1354079303": {
+    "description": "Drone Ci Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/drone-ci-panel.yaml",
+    "nuclei_name": "drone-ci-login-panel"
+  },
+  "-893681401": {
+    "description": "Sophos Web Appliance",
+    "cpe": "cpe:2.3:a:sophos:web_appliance:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-1671.yaml",
+    "nuclei_name": "sophos-web-appliance"
+  },
+  "942678640": {
+    "description": "Proofpoint Protection Server",
+    "cpe": null,
+    "template": "http/exposed-panels/proofpoint-protection-server-panel.yaml",
+    "nuclei_name": "proofpoint-protection-server"
+  },
+  "-633108100": {
+    "description": "Appwrite",
+    "cpe": "cpe:2.3:a:appwrite:appwrite:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-27159.yaml",
+    "nuclei_name": "appwrite"
+  },
+  "-417785140": {
+    "description": "Homer Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/homer-panel.yaml",
+    "nuclei_name": "homer-panel"
+  },
+  "983734701": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/avatier-password-management.yaml",
+    "nuclei_name": "avatier-password-management"
+  },
+  "-1127895693": {
+    "description": "Zuul",
+    "cpe": "cpe:2.3:a:zuul-ci:zuul:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/zuul-panel.yaml",
+    "nuclei_name": "zuul"
+  },
+  "957255151": {
+    "description": "Base Sas",
+    "cpe": "cpe:2.3:a:sas:base_sas:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/sas-login-panel.yaml",
+    "nuclei_name": "base-sas"
+  },
+  "176427349": {
+    "description": "Indionetworks Unibox",
+    "cpe": "cpe:2.3:h:indionetworks:unibox:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/unibox-panel.yaml",
+    "nuclei_name": "indionetworks-unibox"
+  },
+  "698624197": {
+    "description": "Redash",
+    "cpe": "cpe:2.3:a:redash:redash:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-41192.yaml",
+    "nuclei_name": "redash"
+  },
+  "-1324930554": {
+    "description": "Rancher",
+    "cpe": "cpe:2.3:a:rancher:rancher:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/rancher-dashboard.yaml",
+    "nuclei_name": "rancher"
+  },
+  "-1105083093": {
+    "description": "Redhat Keycloak",
+    "cpe": "cpe:2.3:a:redhat:keycloak:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-10770.yaml",
+    "nuclei_name": "redhat-keycloak"
+  },
+  "-2017604252": {
+    "description": "Jellyseerr Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/jellyseerr-login-panel.yaml",
+    "nuclei_name": "jellyseerr-login-panel"
+  },
+  "115295460": {
+    "description": "Strider Cd Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/stridercd-panel.yaml",
+    "nuclei_name": "strider-cd-panel"
+  },
+  "151132309": {
+    "description": "Mgt Commerce Cloudpanel",
+    "cpe": "cpe:2.3:a:mgt-commerce:cloudpanel:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-35885.yaml",
+    "nuclei_name": "mgt-commerce-cloudpanel"
+  },
+  "-2144699833": {
+    "description": "Kasm Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/kasm-login-panel.yaml",
+    "nuclei_name": "kasm-login-panel"
+  },
+  "-633512412": {
+    "description": "Veeam One Reporter",
+    "cpe": "cpe:2.3:a:veeam:one_reporter:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/veeam-panel.yaml",
+    "nuclei_name": "veeam-one-reporter"
+  },
+  "-1013024216": {
+    "description": "Dashy",
+    "cpe": "cpe:2.3:a:dashy:dashy:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/dashy-panel.yaml",
+    "nuclei_name": "dashy"
+  },
+  "-1889244460": {
+    "description": "Arcserve Udp",
+    "cpe": "cpe:2.3:a:arcserve:udp:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-26258.yaml",
+    "nuclei_name": "arcserve-udp"
+  },
+  "933976300": {
+    "description": "Oaooa Pichome",
+    "cpe": "cpe:2.3:a:oaooa:pichome:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/pichome-panel.yaml",
+    "nuclei_name": "oaooa-pichome"
+  },
+  "-1215318992": {
+    "description": "Accellion Kiteworks",
+    "cpe": "cpe:2.3:a:accellion:kiteworks:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/kiteworks-pcn-panel.yaml",
+    "nuclei_name": "accellion-kiteworks"
+  },
+  "-1970367401": {
+    "description": "Vidyo",
+    "cpe": "cpe:2.3:a:vidyo:vidyo:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/vidyo-login.yaml",
+    "nuclei_name": "vidyo"
+  },
+  "1552322396": {
+    "description": "Seafile",
+    "cpe": "cpe:2.3:a:seafile:seafile:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/seafile-panel.yaml",
+    "nuclei_name": "seafile"
+  },
+  "2056442365": {
+    "description": "Kanboard",
+    "cpe": "cpe:2.3:a:kanboard:kanboard:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/kanboard-login.yaml",
+    "nuclei_name": "kanboard"
+  },
+  "876876147": {
+    "description": "Virtuasoftware Cobranca",
+    "cpe": "cpe:2.3:a:virtuasoftware:cobranca:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-37589.yaml",
+    "nuclei_name": "virtuasoftware-cobranca"
+  },
+  "1011076161": {
+    "description": "Abb Aspect Ent 256",
+    "cpe": "cpe:2.3:h:abb:aspect-ent-256:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/aspect-control-panel.yaml",
+    "nuclei_name": "abb-aspect-ent-256"
+  },
+  "598296063": {
+    "description": "Navicat On Prem Server Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/navicat-server-panel.yaml",
+    "nuclei_name": "navicat-on-prem-server-panel"
+  },
+  "-1898583197": {
+    "description": "Openvz Web Panel Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/openvz-web-login.yaml",
+    "nuclei_name": "openvz-web-panel-login-panel"
+  },
+  "-800060828": {
+    "description": "Officekeeper Admin Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/officekeeper-admin-login.yaml",
+    "nuclei_name": "officekeeper-admin-login-panel"
+  },
+  "1949005079": {
+    "description": "Modoboa",
+    "cpe": "cpe:2.3:a:modoboa:modoboa:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-0777.yaml",
+    "nuclei_name": "modoboa"
+  },
+  "-839356603": {
+    "description": "Apigee Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/apigee-panel.yaml",
+    "nuclei_name": "apigee-login-panel"
+  },
+  "-43504595": {
+    "description": "Immich Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/immich-panel.yaml",
+    "nuclei_name": "immich-panel"
+  },
+  "662709064": {
+    "description": "Mantisbt",
+    "cpe": "cpe:2.3:a:mantisbt:mantisbt:*:*:*:*:*:*:*",
+    "template": "http/cves/2017/CVE-2017-7615.yaml",
+    "nuclei_name": "mantisbt"
+  },
+  "-1074357885": {
+    "description": "Western Digital Mycloud Nas",
+    "cpe": "cpe:2.3:a:western_digital:mycloud_nas:*:*:*:*:*:*:*",
+    "template": "http/cves/2016/CVE-2016-10108.yaml",
+    "nuclei_name": "western-digital-mycloud-nas"
+  },
+  "1701804003": {
+    "description": "Servicenow",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-5217.yaml",
+    "nuclei_name": "servicenow"
+  },
+  "-1706783005": {
+    "description": "Atlantis",
+    "cpe": "cpe:2.3:a:runatlantis:atlantis:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/atlantis-detect.yaml",
+    "nuclei_name": "atlantis"
+  },
+  "-578216669": {
+    "description": "Raspberrymatic",
+    "cpe": "cpe:2.3:o:raspberrymatic:raspberrymatic:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/raspberrymatic-panel.yaml",
+    "nuclei_name": "raspberrymatic"
+  },
+  "1693580324": {
+    "description": "Eagle For Apache Kakfa Login",
+    "cpe": null,
+    "template": "http/exposed-panels/efak-login-panel.yaml",
+    "nuclei_name": "eagle-for-apache-kakfa-login"
+  },
+  "889652940": {
+    "description": "Archibus Web Central",
+    "cpe": "cpe:2.3:a:archibus:web_central:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/archibus-webcentral-panel.yaml",
+    "nuclei_name": "archibus-web-central"
+  },
+  "-629968763": {
+    "description": "Shellinabox",
+    "cpe": "cpe:2.3:a:shellinabox_project:shellinabox:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/shell-box.yaml",
+    "nuclei_name": "shellinabox"
+  },
+  "1817615343": {
+    "description": "Regify Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/regify-panel.yaml",
+    "nuclei_name": "regify-login-panel"
+  },
+  "-1416464161": {
+    "description": "Solarwinds Access Rights Manager",
+    "cpe": "cpe:2.3:a:solarwinds:access_rights_manager:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/solarwinds-arm-panel.yaml",
+    "nuclei_name": "solarwinds-access-rights-manager"
+  },
+  "1828614783": {
+    "description": "Dynatrace Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/dynatrace-panel.yaml",
+    "nuclei_name": "dynatrace-login-panel"
+  },
+  "781922099": {
+    "description": "Sunbird Dcim",
+    "cpe": null,
+    "template": "http/exposed-panels/sunbird-dcim-panel.yaml",
+    "nuclei_name": "sunbird-dcim"
+  },
+  "-379154636": {
+    "description": "Kubeview",
+    "cpe": "cpe:2.3:a:kubeview_project:kubeview:*:*:*:*:*:*:*",
+    "template": "http/cves/2022/CVE-2022-45933.yaml",
+    "nuclei_name": "kubeview"
+  },
+  "1604363273": {
+    "description": "Aerohive Hivemanager Classic",
+    "cpe": "cpe:2.3:a:aerohive:hivemanager_classic:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/hivemanager-login-panel.yaml",
+    "nuclei_name": "aerohive-hivemanager-classic"
+  },
+  "-1663319756": {
+    "description": "Sauter Moduweb Vision",
+    "cpe": "cpe:2.3:o:sauter:moduweb_vision:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/sauter-moduwebvision-panel.yaml",
+    "nuclei_name": "sauter-moduweb-vision"
+  },
+  "1090061843": {
+    "description": "Spamtitan Webtitan",
+    "cpe": "cpe:2.3:a:spamtitan:webtitan:*:*:*:*:*:*:*",
+    "template": "http/cves/2011/CVE-2011-4640.yaml",
+    "nuclei_name": "spamtitan-webtitan"
+  },
+  "739801466": {
+    "description": "Cofense Vision Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/cofense-vision-panel.yaml",
+    "nuclei_name": "cofense-vision-login-panel"
+  },
+  "-1343712810": {
+    "description": "Joget Dx",
+    "cpe": "cpe:2.3:a:joget:joget_dx:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/joget/joget-panel.yaml",
+    "nuclei_name": "joget-dx"
+  },
+  "-399298961": {
+    "description": "Ibm Maximo Asset Management",
+    "cpe": "cpe:2.3:a:ibm:maximo_asset_management:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-4463.yaml",
+    "nuclei_name": "ibm-maximo-asset-management"
+  },
+  "1337147129": {
+    "description": "Ibm Websphere Application Server",
+    "cpe": "cpe:2.3:a:ibm:websphere_application_server:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/ibm/ibm-websphere-admin-panel.yaml",
+    "nuclei_name": "ibm-websphere-application-server"
+  },
+  "-1961736892": {
+    "description": "Dzzoffice",
+    "cpe": "cpe:2.3:a:dzzoffice:dzzoffice:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/dzzoffice/dzzoffice-install.yaml",
+    "nuclei_name": "dzzoffice"
+  },
+  "-902890504": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/other/universal-media-xss.yaml",
+    "nuclei_name": "universal-media-server-v13.2.1---cross-site-scripting"
+  },
+  "-1548359600": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/other/sound4-impact-auth-bypass.yaml",
+    "nuclei_name": "sound4-impact/first/pulse/eco-<=-2.x---authentication-bypass"
+  },
+  "-2032163853": {
+    "description": "Jorani",
+    "cpe": "cpe:2.3:a:jorani_project:jorani:*:*:*:*:*:*:*",
+    "template": "http/cves/2018/CVE-2018-15917.yaml",
+    "nuclei_name": "jorani"
+  },
+  "-2073748627": {
+    "description": "Megatech Msnswitch Firmware",
+    "cpe": "cpe:2.3:o:megatech:msnswitch_firmware:*:*:*:*:*:*:*",
+    "template": "http/cves/2022/CVE-2022-32429.yaml",
+    "nuclei_name": "megatech-msnswitch-firmware"
+  },
+  "-1521640213": {
+    "description": "Digitaldruid Hoteldruid",
+    "cpe": "cpe:2.3:a:digitaldruid:hoteldruid:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-37833.yaml",
+    "nuclei_name": "digitaldruid-hoteldruid"
+  },
+  "-582931176": {
+    "description": "Nexusphp",
+    "cpe": "cpe:2.3:a:nexusphp:nexusphp:*:*:*:*:*:*:*",
+    "template": "http/cves/2022/CVE-2022-46888.yaml",
+    "nuclei_name": "nexusphp"
+  },
+  "-1274798165": {
+    "description": "Sophos Mobile",
+    "cpe": "cpe:2.3:a:sophos:mobile:*:*:*:*:*:*:*",
+    "template": "http/cves/2022/CVE-2022-3980.yaml",
+    "nuclei_name": "sophos-mobile"
+  },
+  "217119619": {
+    "description": "Rstudio Connect",
+    "cpe": "cpe:2.3:a:rstudio:connect:*:*:*:*:*:*:*",
+    "template": "http/cves/2022/CVE-2022-38131.yaml",
+    "nuclei_name": "rstudio-connect"
+  },
+  "1410071322": {
+    "description": "Smartertools Smartertrack",
+    "cpe": "cpe:2.3:a:smartertools:smartertrack:*:*:*:*:*:*:*",
+    "template": "http/cves/2022/CVE-2022-24384.yaml",
+    "nuclei_name": "smartertools-smartertrack"
+  },
+  "1464851260": {
+    "description": "Mingsoft Mcms",
+    "cpe": "cpe:2.3:a:mingsoft:mcms:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-50578.yaml",
+    "nuclei_name": "mingsoft-mcms"
+  },
+  "-244067125": {
+    "description": "Contec Solarview Compact Firmware",
+    "cpe": "cpe:2.3:o:contec:solarview_compact_firmware:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-23333.yaml",
+    "nuclei_name": "contec-solarview-compact-firmware"
+  },
+  "-1499940355": {
+    "description": "Rukovoditel",
+    "cpe": "cpe:2.3:a:rukovoditel:rukovoditel:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-35984.yaml",
+    "nuclei_name": "rukovoditel"
+  },
+  "-1465760059": {
+    "description": "Raspap",
+    "cpe": "cpe:2.3:a:raspap:raspap:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-33357.yaml",
+    "nuclei_name": "raspap"
+  },
+  "1749354953": {
+    "description": "Hitachi Vantara Pentaho Business Analytics Server",
+    "cpe": "cpe:2.3:a:hitachi:vantara_pentaho_business_analytics_server:*:*:*:*:*:*:*",
+    "template": "http/cves/2022/CVE-2022-43769.yaml",
+    "nuclei_name": "hitachi-vantara-pentaho-business-analytics-server"
+  },
+  "-1350437236": {
+    "description": "Wavlink Wl Wn530H4 Firmware",
+    "cpe": "cpe:2.3:o:wavlink:wl-wn530h4_firmware:*:*:*:*:*:*:*",
+    "template": "http/cves/2022/CVE-2022-48165.yaml",
+    "nuclei_name": "wavlink-wl-wn530h4-firmware"
+  },
+  "874152924": {
+    "description": "Likeshop",
+    "cpe": "cpe:2.3:a:likeshop:likeshop:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-0352.yaml",
+    "nuclei_name": "likeshop"
+  },
+  "1170495932": {
+    "description": "Fortra Goanywhere Mft",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "fortra-goanywhere-mft"
+  },
+  "1828756398": {
+    "description": "Goanywhere",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "goanywhere"
+  },
+  "-74348711": {
+    "description": "Qlik Sense",
+    "cpe": "cpe:2.3:a:qlik:qlik_sense:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-41265.yaml",
+    "nuclei_name": "qlik-sense"
+  },
+  "-2097033750": {
+    "description": "Vertaai Modeldb",
+    "cpe": "cpe:2.3:a:vertaai:modeldb:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-6023.yaml",
+    "nuclei_name": "vertaai-modeldb"
+  },
+  "-165631681": {
+    "description": "Gibbon",
+    "cpe": "cpe:2.3:a:gibbonedu:gibbon:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-34598.yaml",
+    "nuclei_name": "gibbon"
+  },
+  "1099097618": {
+    "description": "Squidex",
+    "cpe": "cpe:2.3:a:squidex.io:squidex:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-24278.yaml",
+    "nuclei_name": "squidex"
+  },
+  "-1247684400": {
+    "description": "Axigen Mobile Webmail",
+    "cpe": "cpe:2.3:a:axigen:axigen_mobile_webmail:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-40355.yaml",
+    "nuclei_name": "axigen-mobile-webmail"
+  },
+  "440258421": {
+    "description": "Dolibarr Erp\\/Crm",
+    "cpe": "cpe:2.3:a:dolibarr:dolibarr_erp\\/crm:*:*:*:*:*:*:*",
+    "template": "http/cves/2012/CVE-2012-1226.yaml",
+    "nuclei_name": "dolibarr-erp\\/crm"
+  },
+  "780351152": {
+    "description": "Microweber",
+    "cpe": "cpe:2.3:a:microweber:microweber:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-13405.yaml",
+    "nuclei_name": "microweber"
+  },
+  "163538942": {
+    "description": "Cdata Arc",
+    "cpe": "cpe:2.3:a:cdata:arc:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-24243.yaml",
+    "nuclei_name": "cdata-arc"
+  },
+  "1469328760": {
+    "description": "Sigb Pmb",
+    "cpe": "cpe:2.3:a:sigb:pmb:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-24735.yaml",
+    "nuclei_name": "sigb-pmb"
+  },
+  "-2017596142": {
+    "description": "Nocodb",
+    "cpe": null,
+    "template": "http/cves/2026/CVE-2026-28358.yaml",
+    "nuclei_name": "nocodb"
+  },
+  "-1317621215": {
+    "description": "Dlink D View 8",
+    "cpe": "cpe:2.3:a:dlink:d-view_8:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-5074.yaml",
+    "nuclei_name": "dlink-d-view-8"
+  },
+  "1380908726": {
+    "description": "Jeecg P3 Biz Chat",
+    "cpe": "cpe:2.3:a:jeecg_p3_biz_chat_project:jeecg_p3_biz_chat:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-33510.yaml",
+    "nuclei_name": "jeecg-p3-biz-chat"
+  },
+  "-47932290": {
+    "description": "Craft Cms",
+    "cpe": "cpe:2.3:a:craftcms:craft_cms:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-9757.yaml",
+    "nuclei_name": "craft-cms"
+  },
+  "-1649949475": {
+    "description": "Humansignal Label Studio",
+    "cpe": "cpe:2.3:a:humansignal:label_studio:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-47115.yaml",
+    "nuclei_name": "humansignal-label-studio"
+  },
+  "-1680052984": {
+    "description": "Web2Py",
+    "cpe": "cpe:2.3:a:web2py:web2py:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-22432.yaml",
+    "nuclei_name": "web2py"
+  },
+  "989289239": {
+    "description": "Progress Moveit Transfer",
+    "cpe": "cpe:2.3:a:progress:moveit_transfer:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-35708.yaml",
+    "nuclei_name": "progress-moveit-transfer"
+  },
+  "1540720428": {
+    "description": "Sysaid",
+    "cpe": "cpe:2.3:a:sysaid:sysaid:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-31862.yaml",
+    "nuclei_name": "sysaid"
+  },
+  "-476299640": {
+    "description": "Hestiacp Control Panel",
+    "cpe": "cpe:2.3:a:hestiacp:control_panel:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-3479.yaml",
+    "nuclei_name": "hestiacp-control-panel"
+  },
+  "463802404": {
+    "description": "Ray",
+    "cpe": "cpe:2.3:a:ray_project:ray:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-6020.yaml",
+    "nuclei_name": "ray"
+  },
+  "1903390397": {
+    "description": "Mjdm Majordomo",
+    "cpe": "cpe:2.3:a:mjdm:majordomo:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-50917.yaml",
+    "nuclei_name": "mjdm-majordomo"
+  },
+  "475145467": {
+    "description": "Zimbra",
+    "cpe": "cpe:2.3:a:zimbra:zimbra:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-37580.yaml",
+    "nuclei_name": "zimbra"
+  },
+  "-1381126564": {
+    "description": "Sonicwall Analytics",
+    "cpe": "cpe:2.3:a:sonicwall:analytics:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-34133.yaml",
+    "nuclei_name": "sonicwall-analytics"
+  },
+  "2144485375": {
+    "description": "Icewarp",
+    "cpe": "cpe:2.3:a:icewarp:icewarp:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-37728.yaml",
+    "nuclei_name": "icewarp"
+  },
+  "-1189292869": {
+    "description": "Flatpress",
+    "cpe": "cpe:2.3:a:flatpress:flatpress:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-41432.yaml",
+    "nuclei_name": "flatpress"
+  },
+  "-1414548363": {
+    "description": "Cybelsoft Thinvnc",
+    "cpe": "cpe:2.3:a:cybelsoft:thinvnc:*:*:*:*:*:*:*",
+    "template": "http/cves/2019/CVE-2019-17662.yaml",
+    "nuclei_name": "cybelsoft-thinvnc"
+  },
+  "762074255": {
+    "description": "Qdpm",
+    "cpe": "cpe:2.3:a:qdpm:qdpm:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-19515.yaml",
+    "nuclei_name": "qdpm"
+  },
+  "-1606065523": {
+    "description": "Chachethq Cachet",
+    "cpe": "cpe:2.3:a:chachethq:cachet:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-39165.yaml",
+    "nuclei_name": "chachethq-cachet"
+  },
+  "-2098066288": {
+    "description": "Genieacs",
+    "cpe": "cpe:2.3:a:genieacs:genieacs:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-46704.yaml",
+    "nuclei_name": "genieacs"
+  },
+  "1582430156": {
+    "description": "Apache Superset",
+    "cpe": "cpe:2.3:a:apache:superset:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-44451.yaml",
+    "nuclei_name": "apache-superset"
+  },
+  "106844876": {
+    "description": "Revive Adserver",
+    "cpe": "cpe:2.3:a:revive-adserver:revive_adserver:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-8115.yaml",
+    "nuclei_name": "revive-adserver"
+  },
+  "688609340": {
+    "description": "Agentejo Cockpit",
+    "cpe": "cpe:2.3:a:agentejo:cockpit:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-35848.yaml",
+    "nuclei_name": "agentejo-cockpit"
+  },
+  "-186961397": {
+    "description": "Apache Kylin",
+    "cpe": "cpe:2.3:a:apache:kylin:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-13937.yaml",
+    "nuclei_name": "apache-kylin"
+  },
+  "-1599943282": {
+    "description": "Filecatalyst",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "filecatalyst"
+  },
+  "-1728967963": {
+    "description": "Veeam Service Provider Console",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "veeam-service-provider-console"
+  },
+  "702863115": {
+    "description": "Moosocial Moostore",
+    "cpe": "cpe:2.3:a:moosocial:moostore:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-4174.yaml",
+    "nuclei_name": "moosocial-moostore"
+  },
+  "-831756631": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2026/CVE-2026-21858.yaml",
+    "nuclei_name": "n8n-webhooks---remote-code-execution"
+  },
+  "-130447705": {
+    "description": "Umami Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/umami-panel.yaml",
+    "nuclei_name": "umami-panel"
+  },
+  "307296554": {
+    "description": "Snowflake",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "snowflake"
+  },
+  "697691819": {
+    "description": "Yardi Voyager",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "yardi-voyager"
+  },
+  "1862800928": {
+    "description": "Virtual Traffic Manager",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-7593.yaml",
+    "nuclei_name": "virtual-traffic-manager"
+  },
+  "1857752096": {
+    "description": "Searxng Search",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "searxng-search"
+  },
+  "-601917817": {
+    "description": "Ip Webcam Viewer Page",
+    "cpe": null,
+    "template": "http/iot/ip-webcam.yaml",
+    "nuclei_name": "ip-webcam-viewer-page"
+  },
+  "-139383140": {
+    "description": "Schneider Electric",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "schneider-electric"
+  },
+  "953127083": {
+    "description": "Schneider Electric Xflow",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "schneider-electric-xflow"
+  },
+  "1323738809": {
+    "description": "Sonatype Nexus Repository Manager",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sonatype-nexus-repository-manager"
+  },
+  "-1294748862": {
+    "description": "Fastpanel",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "fast"
+  },
+  "1792417660": {
+    "description": "Oracle Rest Data Services",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "oracle-rest-data-services"
+  },
+  "-1051205943": {
+    "description": "Siemens Simatic S7 1200",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "siemens-simatic-s7-1200"
+  },
+  "607493189": {
+    "description": "Teltonika Networks",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "teltonika-networks"
+  },
+  "-1308238121": {
+    "description": "Reolink",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "reolink"
+  },
+  "1519363246": {
+    "description": "N Able N Central",
+    "cpe": "cpe:2.3:a:n-able:n-central:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/ncentral-panel.yaml",
+    "nuclei_name": "n-able-n-central"
+  },
+  "-1761642992": {
+    "description": "Vesta Hosting Control Panel",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "vesta-hosting-control"
+  },
+  "-1398529462": {
+    "description": "Grandstream",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "grandstream"
+  },
+  "96215732": {
+    "description": "Comxchange",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "comxchange"
+  },
+  "-1818779764": {
+    "description": "Etic Telecom",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "etic-telecom"
+  },
+  "-1548649046": {
+    "description": "Sophos",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sophos"
+  },
+  "236252842": {
+    "description": "Esl Management System",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "esl-management-system"
+  },
+  "-1939892142": {
+    "description": "Sabnzbd",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "sabnzbd"
+  },
+  "1463037400": {
+    "description": "Enghouse Systems Lifesize",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "enghouse-systems-lifesize"
+  },
+  "1506998866": {
+    "description": "Mitsubishi Air Condition",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "mitsubishi-air-condition"
+  },
+  "487597720": {
+    "description": "Schneider Electric Ecostruxure",
+    "cpe": null,
+    "template": "http/technologies/favicon-detect.yaml",
+    "nuclei_name": "schneider-electric-ecostruxure"
+  },
+  "-498581627": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/technologies/maian-cart-detect.yaml",
+    "nuclei_name": null
+  },
+  "-144483185": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/technologies/aem-detect.yaml",
+    "nuclei_name": null
+  },
+  "2063459123": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/technologies/sonicwall-email-security-detect.yaml",
+    "nuclei_name": null
+  },
+  "-1053531639": {
+    "description": "Versa Analytics",
+    "cpe": null,
+    "template": "http/technologies/versa/versa-networks-detect.yaml",
+    "nuclei_name": "versa-analytics"
+  },
+  "-1086395444": {
+    "description": "Versa Analytics",
+    "cpe": null,
+    "template": "http/technologies/versa/versa-networks-detect.yaml",
+    "nuclei_name": "versa-analytics"
+  },
+  "186362384": {
+    "description": "Versa Analytics",
+    "cpe": null,
+    "template": "http/technologies/versa/versa-networks-detect.yaml",
+    "nuclei_name": "versa-analytics"
+  },
+  "2033952700": {
+    "description": "Versa Analytics",
+    "cpe": null,
+    "template": "http/technologies/versa/versa-networks-detect.yaml",
+    "nuclei_name": "versa-analytics"
+  },
+  "-534530225": {
+    "description": "Versa Networks Concerto",
+    "cpe": "cpe:2.3:a:versa-networks:concerto:*:*:*:*:*:*:*",
+    "template": "http/cves/2025/CVE-2025-34027.yaml",
+    "nuclei_name": "versa-networks-concerto"
+  },
+  "1937041138": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/technologies/apache/apache-streampipes-detect.yaml",
+    "nuclei_name": null
+  },
+  "480680877": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/technologies/apache/apache-streampipes-detect.yaml",
+    "nuclei_name": null
+  },
+  "386116288": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/imgproxy-unauth.yaml",
+    "nuclei_name": null
+  },
+  "1106649083": {
+    "description": "Logo",
+    "cpe": null,
+    "template": "http/iot/liveview-axis-camera.yaml",
+    "nuclei_name": "logo"
+  },
+  "-1217239281": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/somansa-dlp-detect.yaml",
+    "nuclei_name": null
+  },
+  "-595620639": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/jfrog-login.yaml",
+    "nuclei_name": null
+  },
+  "-1341442175": {
+    "description": "Fortinet Fortisiem",
+    "cpe": "cpe:2.3:a:fortinet:fortisiem:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/fortinet/fortisiem-panel.yaml",
+    "nuclei_name": "fortinet-fortisiem"
+  },
+  "-1940372141": {
+    "description": "Mitel 6000",
+    "cpe": "cpe:2.3:a:mitel:6000:*:*:*:*:*:*:*",
+    "template": "network/cves/2025/CVE-2025-47188.yaml",
+    "nuclei_name": "mitel-6000"
+  },
+  "-447557905": {
+    "description": "Mitel 6000",
+    "cpe": "cpe:2.3:a:mitel:6000:*:*:*:*:*:*:*",
+    "template": "network/cves/2025/CVE-2025-47188.yaml",
+    "nuclei_name": "mitel-6000"
+  },
+  "284403119": {
+    "description": "Alltena Allegra",
+    "cpe": "cpe:2.3:a:alltena:allegra:*:*:*:*:*:*:*",
+    "template": "code/cves/2025/CVE-2025-6216.yaml",
+    "nuclei_name": "alltena-allegra"
+  },
+  "1358855492": {
+    "description": "Privatebin",
+    "cpe": "cpe:2.3:a:privatebin:privatebin:*:*:*:*:*:*:*",
+    "template": "http/technologies/privatebin-detect.yaml",
+    "nuclei_name": "privatebin"
+  },
+  "-976853304": {
+    "description": "Mudler Localai",
+    "cpe": "cpe:2.3:a:mudler:localai:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-6095.yaml",
+    "nuclei_name": "mudler-localai"
+  },
+  "-672476364": {
+    "description": "Cryptshare",
+    "cpe": null,
+    "template": "http/technologies/cryptshare-detect.yaml",
+    "nuclei_name": "cryptshare"
+  },
+  "-1059646869": {
+    "description": "Cryptshare",
+    "cpe": null,
+    "template": "http/technologies/cryptshare-detect.yaml",
+    "nuclei_name": "cryptshare"
+  },
+  "1975020705": {
+    "description": "Lobe Chat",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-32964.yaml",
+    "nuclei_name": "lobe-chat"
+  },
+  "801517258": {
+    "description": "Ibm Api Connect Developer Portal",
+    "cpe": null,
+    "template": "http/technologies/ibm/ibm-api-connect-developer-portal-detect.yaml",
+    "nuclei_name": "ibm-api-connect-developer-portal"
+  },
+  "707491698": {
+    "description": "Ibm Operational Decision Manager",
+    "cpe": "cpe:2.3:a:ibm:operational_decision_manager:*:*:*:*:*:*:*",
+    "template": "http/technologies/ibm/ibm-odm-detect.yaml",
+    "nuclei_name": "ibm-operational-decision-manager"
+  },
+  "657337228": {
+    "description": "Linuxfoundation Harbor",
+    "cpe": "cpe:2.3:a:linuxfoundation:harbor:*:*:*:*:*:*:*",
+    "template": "http/cves/2019/CVE-2019-16097.yaml",
+    "nuclei_name": "linuxfoundation-harbor"
+  },
+  "981081715": {
+    "description": "Pocketbase Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/pocketbase-panel.yaml",
+    "nuclei_name": "pocketbase-panel"
+  },
+  "-694003434": {
+    "description": "Remote Support",
+    "cpe": null,
+    "template": "http/exposed-panels/beyondtrust-remotesupport-panel.yaml",
+    "nuclei_name": "remote-support"
+  },
+  "-272853549": {
+    "description": "Khoj",
+    "cpe": null,
+    "template": "http/technologies/khoj-detect.yaml",
+    "nuclei_name": "khoj"
+  },
+  "775930718": {
+    "description": "Dizquetv",
+    "cpe": null,
+    "template": "http/technologies/dizquetv-detect.yaml",
+    "nuclei_name": "dizquetv"
+  },
+  "1080665471": {
+    "description": "Streamlit",
+    "cpe": null,
+    "template": "http/technologies/streamlit-detect.yaml",
+    "nuclei_name": "streamlit"
+  },
+  "523757057": {
+    "description": "Apache Answer",
+    "cpe": "cpe:2.3:a:apache:answer:*:*:*:*:*:*:*",
+    "template": "http/technologies/apache/apache-answer-detect.yaml",
+    "nuclei_name": "apache-answer"
+  },
+  "1155196680": {
+    "description": "Apache Inlong",
+    "cpe": "cpe:2.3:a:apache:inlong:*:*:*:*:*:*:*",
+    "template": "http/default-logins/apache/apache-inlong-default-login.yaml",
+    "nuclei_name": "apache-inlong"
+  },
+  "245183385": {
+    "description": "Stirling Pdf",
+    "cpe": null,
+    "template": "http/technologies/stirling-pdf-detect.yaml",
+    "nuclei_name": "stirling-pdf"
+  },
+  "-1797138069": {
+    "description": "Cacti",
+    "cpe": "cpe:2.3:a:cacti:cacti:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-8813.yaml",
+    "nuclei_name": "cacti"
+  },
+  "-260118452": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposures/configs/starnet-dmb-bs-ftp-credentials-disclosure.yaml",
+    "nuclei_name": "starnet-dmb-bs---ftp-credentials-disclosure"
+  },
+  "-286484075": {
+    "description": "Openweb Ui Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/openwebui-panel.yaml",
+    "nuclei_name": "openweb-ui-panel"
+  },
+  "868509217": {
+    "description": "Dw Spectrum Server Firmware",
+    "cpe": "cpe:2.3:o:dw:spectrum_server_firmware:*:*:*:*:*:*:*",
+    "template": "http/cves/2022/CVE-2022-34534.yaml",
+    "nuclei_name": "dw-spectrum-server-firmware"
+  },
+  "-121681558": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/default-logins/ampjuke-default-login.yaml",
+    "nuclei_name": "ampjuke---default"
+  },
+  "-1197926023": {
+    "description": "Bonita Portal Login",
+    "cpe": null,
+    "template": "http/exposed-panels/bonita-portal-panel.yaml",
+    "nuclei_name": "bonita-portal-login"
+  },
+  "262502857": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/default-logins/ibm/ibm-hmc-default-login.yaml",
+    "nuclei_name": "ibm-power-hmc---default"
+  },
+  "-268676052": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/iot/cae-monitor-panel.yaml",
+    "nuclei_name": "cae-monitoring---login"
+  },
+  "647951307": {
+    "description": "Infinispan",
+    "cpe": null,
+    "template": "http/default-logins/infinispan/infinispan-default-login.yaml",
+    "nuclei_name": "infinispan"
+  },
+  "1328449667": {
+    "description": "Elasticsearch",
+    "cpe": "cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*",
+    "template": "http/default-logins/elasticsearch/elasticsearch-default-login.yaml",
+    "nuclei_name": "elasticsearch"
+  },
+  "1907840597": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/default-logins/pensando/pensando-default-login.yaml",
+    "nuclei_name": "amd-pensando-psm---default"
+  },
+  "-1410437493": {
+    "description": "Unauthenticated Smartface Panel",
+    "cpe": null,
+    "template": "http/misconfiguration/innovatrics-smartface-panel.yaml",
+    "nuclei_name": "unauthenticated-smartface-panel"
+  },
+  "29632872": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/thanos-prometheus-exposure.yaml",
+    "nuclei_name": "thanos-prometheus-setup---exposure"
+  },
+  "-2070047203": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/vercel-source-exposure.yaml",
+    "nuclei_name": "vercel-source-code-exposure"
+  },
+  "-1320884137": {
+    "description": "Dbgate",
+    "cpe": null,
+    "template": "http/misconfiguration/dbgate-anonymous-access.yaml",
+    "nuclei_name": "dbgate"
+  },
+  "-1338105374": {
+    "description": "Unauth Phoenix Dashboard",
+    "cpe": null,
+    "template": "http/misconfiguration/unauth-phoenix-dashboard.yaml",
+    "nuclei_name": "unauth-phoenix-dashboard"
+  },
+  "-916902413": {
+    "description": "Self Service Reset Password Management",
+    "cpe": null,
+    "template": "http/exposed-panels/tools4ever-ssrpm-panel.yaml",
+    "nuclei_name": "self-service-reset-password-management"
+  },
+  "-915768386": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/twonky-server-exposure.yaml",
+    "nuclei_name": "twonky-server---exposure"
+  },
+  "-594722214": {
+    "description": "Helm",
+    "cpe": "cpe:2.3:a:helm:helm:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/helm-dashboard-exposure.yaml",
+    "nuclei_name": "helm"
+  },
+  "-945121295": {
+    "description": "Boonex Dolphin",
+    "cpe": "cpe:2.3:a:boonex:dolphin:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/installer/dolphin-installer.yaml",
+    "nuclei_name": "boonex-dolphin"
+  },
+  "1399717985": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/installer/emby-installer.yaml",
+    "nuclei_name": "emby-installation-page---exposure"
+  },
+  "-236105569": {
+    "description": "Basercms",
+    "cpe": null,
+    "template": "http/misconfiguration/installer/basercms-install.yaml",
+    "nuclei_name": "basercms"
+  },
+  "899320116": {
+    "description": "Zen Cart",
+    "cpe": "cpe:2.3:a:zen-cart:zen_cart:*:*:*:*:*:*:*",
+    "template": "http/misconfiguration/installer/zencart-installer.yaml",
+    "nuclei_name": "zen-cart"
+  },
+  "-463230636": {
+    "description": "Quest Kace System Management Appliance",
+    "cpe": "cpe:2.3:a:quest:kace_system_management_appliance:*:*:*:*:*:*:*",
+    "template": "http/cves/2018/CVE-2018-11138.yaml",
+    "nuclei_name": "quest-kace-system-management-appliance"
+  },
+  "1315386913": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/installer/vironeer-installer.yaml",
+    "nuclei_name": "vironeer-installer---exposure"
+  },
+  "-1851491385": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/installer/indegy-sensor-installer.yaml",
+    "nuclei_name": "indegy-sensor-setup---installer"
+  },
+  "700046539": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/misconfiguration/installer/stackposts-installer.yaml",
+    "nuclei_name": "stackposts-installation-page---exposure"
+  },
+  "1192389544": {
+    "description": "Ni Web Based Configuration & Monitoring",
+    "cpe": null,
+    "template": "http/exposed-panels/national-instruments/ni-web-based-panel.yaml",
+    "nuclei_name": "ni-web-based-configuration-&-monitoring"
+  },
+  "-234487373": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/iot/moxa-vpn-router-panel.yaml",
+    "nuclei_name": "moxa-oncell-vpn---login"
+  },
+  "-206100324": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cnvd/2023/CNVD-2023-72138.yaml",
+    "nuclei_name": "livegbs-user/save---logical-flaw"
+  },
+  "-15980305": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cnvd/2021/CNVD-2021-64035.yaml",
+    "nuclei_name": "leadsec-vpn---arbitrary-file-read"
+  },
+  "-1135703796": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/polarion-siemens-panel.yaml",
+    "nuclei_name": "polarion-siemens-login"
+  },
+  "707299418": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/polarion-siemens-panel.yaml",
+    "nuclei_name": "polarion-siemens-login"
+  },
+  "-542502280": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-57788.yaml",
+    "nuclei_name": "commvault-unauthenticated-password-disclosure-(wt-2025-0047)"
+  },
+  "-1495233116": {
+    "description": "Ackee Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/ackee-panel.yaml",
+    "nuclei_name": "ackee-panel"
+  },
+  "1460499495": {
+    "description": "Nagios Xi",
+    "cpe": "cpe:2.3:a:nagios:nagios_xi:*:*:*:*:*:*:*",
+    "template": "http/vulnerabilities/nagios/nagios-xi-xss.yaml",
+    "nuclei_name": "nagios-xi"
+  },
+  "125375398": {
+    "description": "Ekare Insight Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/ekare-insight-panel.yaml",
+    "nuclei_name": "ekare-insight-panel"
+  },
+  "1606029165": {
+    "description": "Openvas Manager",
+    "cpe": "cpe:2.3:a:openvas:openvas_manager:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/openvas-panel.yaml",
+    "nuclei_name": "openvas-manager"
+  },
+  "-219625874": {
+    "description": "Bonobo Git Server",
+    "cpe": "cpe:2.3:a:bonobogitserver:bonobo_git_server:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/bonobo-server-panel.yaml",
+    "nuclei_name": "bonobo-git-server"
+  },
+  "1937353549": {
+    "description": "N Able N Central",
+    "cpe": "cpe:2.3:a:n-able:n-central:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/ncentral-panel.yaml",
+    "nuclei_name": "n-able-n-central"
+  },
+  "-1217039701": {
+    "description": "Qualitor",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-48360.yaml",
+    "nuclei_name": "qualitor"
+  },
+  "-137577333": {
+    "description": "Misp",
+    "cpe": "cpe:2.3:a:misp:misp:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/misp-panel.yaml",
+    "nuclei_name": "misp"
+  },
+  "-948009664": {
+    "description": "Self Service Reset Password Management",
+    "cpe": null,
+    "template": "http/exposed-panels/tools4ever-ssrpm-panel.yaml",
+    "nuclei_name": "self-service-reset-password-management"
+  },
+  "-1295577382": {
+    "description": "Wildix Collaboration Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/wildix-collaboration-panel.yaml",
+    "nuclei_name": "wildix-collaboration-panel"
+  },
+  "-765377534": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/windows-admin-center-panel.yaml",
+    "nuclei_name": "windows-admin-center-panel---detection"
+  },
+  "1330269434": {
+    "description": "Axway Securetransport",
+    "cpe": "cpe:2.3:a:axway:securetransport:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/axway-securetransport-panel.yaml",
+    "nuclei_name": "axway-securetransport"
+  },
+  "206985584": {
+    "description": "Xgenecloud Nocodb",
+    "cpe": "cpe:2.3:a:xgenecloud:nocodb:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/nocodb-panel.yaml",
+    "nuclei_name": "xgenecloud-nocodb"
+  },
+  "203612613": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/request-tracker-panel.yaml",
+    "nuclei_name": "request-tracker"
+  },
+  "-449283196": {
+    "description": "Gogs",
+    "cpe": "cpe:2.3:a:gogs:gogs:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/gogs-panel.yaml",
+    "nuclei_name": "gogs"
+  },
+  "1935513730": {
+    "description": "Gogs",
+    "cpe": "cpe:2.3:a:gogs:gogs:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/gogs-panel.yaml",
+    "nuclei_name": "gogs"
+  },
+  "-82958153": {
+    "description": "Connectwise Screenconnect",
+    "cpe": "cpe:2.3:a:connectwise:screenconnect:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-1709.yaml",
+    "nuclei_name": "connectwise-screenconnect"
+  },
+  "487145192": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/malwared-byob-rce.yaml",
+    "nuclei_name": "malwared-byob---unauthenticated-remote-code-execution"
+  },
+  "1928933157": {
+    "description": "Onlyoffice",
+    "cpe": "cpe:2.3:a:onlyoffice:onlyoffice:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/onlyoffice-login-panel.yaml",
+    "nuclei_name": "onlyoffice"
+  },
+  "826083956": {
+    "description": "Onlyoffice",
+    "cpe": "cpe:2.3:a:onlyoffice:onlyoffice:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/onlyoffice-login-panel.yaml",
+    "nuclei_name": "onlyoffice"
+  },
+  "-1380930248": {
+    "description": "Onlyoffice",
+    "cpe": "cpe:2.3:a:onlyoffice:onlyoffice:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/onlyoffice-login-panel.yaml",
+    "nuclei_name": "onlyoffice"
+  },
+  "-285544629": {
+    "description": "Onlyoffice",
+    "cpe": "cpe:2.3:a:onlyoffice:onlyoffice:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/onlyoffice-login-panel.yaml",
+    "nuclei_name": "onlyoffice"
+  },
+  "812741391": {
+    "description": "Onlyoffice",
+    "cpe": "cpe:2.3:a:onlyoffice:onlyoffice:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/onlyoffice-login-panel.yaml",
+    "nuclei_name": "onlyoffice"
+  },
+  "-1908328911": {
+    "description": "Sangoma Freepbx",
+    "cpe": "cpe:2.3:a:sangoma:freepbx:*:*:*:*:*:*:*",
+    "template": "http/cves/2025/CVE-2025-64328.yaml",
+    "nuclei_name": "sangoma-freepbx"
+  },
+  "1574423538": {
+    "description": "Sangoma Freepbx",
+    "cpe": "cpe:2.3:a:sangoma:freepbx:*:*:*:*:*:*:*",
+    "template": "http/cves/2025/CVE-2025-64328.yaml",
+    "nuclei_name": "sangoma-freepbx"
+  },
+  "855432563": {
+    "description": "Akhq Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/akhq-panel.yaml",
+    "nuclei_name": "akhq-panel"
+  },
+  "-1951475503": {
+    "description": "Huginn Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/huginn-panel.yaml",
+    "nuclei_name": "huginn-login-panel"
+  },
+  "230963457": {
+    "description": "Zohocorp Manageengine Exchange Reporter Plus",
+    "cpe": "cpe:2.3:a:zohocorp:manageengine_exchange_reporter_plus:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/zoho/manageengine-exchangereporter.yaml",
+    "nuclei_name": "zohocorp-manageengine-exchange-reporter-plus"
+  },
+  "1017650009": {
+    "description": "Bynder Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/bynder-panel.yaml",
+    "nuclei_name": "bynder-login-panel"
+  },
+  "-1569311459": {
+    "description": "Oneview",
+    "cpe": null,
+    "template": "http/exposed-panels/hpe-oneview-panel.yaml",
+    "nuclei_name": "oneview"
+  },
+  "963565804": {
+    "description": "Wftpserver",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-47813.yaml",
+    "nuclei_name": "wftpserver"
+  },
+  "169658321": {
+    "description": "Veeam Backup Enterprise Manager Login",
+    "cpe": null,
+    "template": "http/exposed-panels/veeam-backup-manager-login.yaml",
+    "nuclei_name": "veeam-backup-enterprise-manager-login"
+  },
+  "529766441": {
+    "description": "Web Controller",
+    "cpe": null,
+    "template": "http/exposed-panels/espec-web-controller-panel.yaml",
+    "nuclei_name": "web-controller"
+  },
+  "1190353375": {
+    "description": "Web Controller",
+    "cpe": null,
+    "template": "http/exposed-panels/espec-web-controller-panel.yaml",
+    "nuclei_name": "web-controller"
+  },
+  "484766002": {
+    "description": "Danswer",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-9617.yaml",
+    "nuclei_name": "danswer"
+  },
+  "-178113786": {
+    "description": "Authentik Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/authentik-panel.yaml",
+    "nuclei_name": "authentik-panel"
+  },
+  "-945076912": {
+    "description": "Cisco Ise Admin Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/cisco/cisco-ise-admin-panel.yaml",
+    "nuclei_name": "cisco-ise-admin-login-panel"
+  },
+  "-12304266": {
+    "description": "Cisco Ise Admin Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/cisco/cisco-ise-admin-panel.yaml",
+    "nuclei_name": "cisco-ise-admin-login-panel"
+  },
+  "-1067582922": {
+    "description": "Ivanti Incapptic Connect",
+    "cpe": "cpe:2.3:a:ivanti:incapptic_connect:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/incapptic-connect-panel.yaml",
+    "nuclei_name": "ivanti-incapptic-connect"
+  },
+  "1253194620": {
+    "description": "Orbeon Forms",
+    "cpe": null,
+    "template": "http/exposed-panels/orbeon-forms-exposure.yaml",
+    "nuclei_name": "orbeon-forms"
+  },
+  "544208100": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-49825.yaml",
+    "nuclei_name": "teleport---authentication-bypass"
+  },
+  "1854879765": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-49825.yaml",
+    "nuclei_name": "teleport---authentication-bypass"
+  },
+  "-1275955539": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-49825.yaml",
+    "nuclei_name": "teleport---authentication-bypass"
+  },
+  "1158194469": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/suse-manager-panel.yaml",
+    "nuclei_name": "suse-manager-server"
+  },
+  "-2056571568": {
+    "description": "Superagi",
+    "cpe": null,
+    "template": "http/exposed-panels/superagi-panel.yaml",
+    "nuclei_name": "superagi"
+  },
+  "-2023266783": {
+    "description": "Matomo",
+    "cpe": "cpe:2.3:a:matomo:matomo:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/matomo-panel.yaml",
+    "nuclei_name": "matomo"
+  },
+  "-1068289244": {
+    "description": "Opnsense",
+    "cpe": null,
+    "template": "http/exposed-panels/opnsense-panel.yaml",
+    "nuclei_name": "opnsense"
+  },
+  "-608690655": {
+    "description": "Unleash Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/unleash-panel.yaml",
+    "nuclei_name": "unleash-panel"
+  },
+  "1971268439": {
+    "description": "Openemr",
+    "cpe": "cpe:2.3:a:open-emr:openemr:*:*:*:*:*:*:*",
+    "template": "http/cves/2019/CVE-2019-14530.yaml",
+    "nuclei_name": "openemr"
+  },
+  "97378986": {
+    "description": "Dify",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-11750.yaml",
+    "nuclei_name": "dify"
+  },
+  "-516760689": {
+    "description": "Rapid7 Nexpose Vm Security Console",
+    "cpe": null,
+    "template": "http/exposed-panels/nexpose-panel.yaml",
+    "nuclei_name": "rapid7-nexpose-vm-security-console"
+  },
+  "-1849398868": {
+    "description": "Abb Aspect Ent 256",
+    "cpe": "cpe:2.3:h:abb:aspect-ent-256:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/aspect-control-panel.yaml",
+    "nuclei_name": "abb-aspect-ent-256"
+  },
+  "1991646591": {
+    "description": "Dockwatch Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/dockwatch-panel.yaml",
+    "nuclei_name": "dockwatch-panel"
+  },
+  "-2107233094": {
+    "description": "Progress Whatsup Gold",
+    "cpe": "cpe:2.3:a:progress:whatsup_gold:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-6670.yaml",
+    "nuclei_name": "progress-whatsup-gold"
+  },
+  "751911084": {
+    "description": "Eset Protect Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/eset-protect-panel.yaml",
+    "nuclei_name": "eset-protect-login-panel"
+  },
+  "-1909533337": {
+    "description": "Kiwi Tcms",
+    "cpe": "cpe:2.3:a:kiwitcms:kiwi_tcms:*:*:*:*:*:*:*",
+    "template": "http/vulnerabilities/other/kiwitcms-json-rpc.yaml",
+    "nuclei_name": "kiwi-tcms"
+  },
+  "-2028554187": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-25723.yaml",
+    "nuclei_name": "zenml-zenml-server---improper-authentication"
+  },
+  "-418614327": {
+    "description": "Tt Rss Tiny Tiny Rss",
+    "cpe": "cpe:2.3:a:tt-rss:tiny_tiny_rss:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/tiny-rss-panel.yaml",
+    "nuclei_name": "tt-rss-tiny-tiny-rss"
+  },
+  "-742276344": {
+    "description": "Emc Recoverpoint",
+    "cpe": null,
+    "template": "http/exposed-panels/recoverpoint-panel.yaml",
+    "nuclei_name": "emc-recoverpoint"
+  },
+  "1952289652": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/procore-panel.yaml",
+    "nuclei_name": "procore-login"
+  },
+  "-1616420987": {
+    "description": "Opennebula Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/opennebula-panel.yaml",
+    "nuclei_name": "opennebula-login-panel"
+  },
+  "656672194": {
+    "description": "Opennebula Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/opennebula-panel.yaml",
+    "nuclei_name": "opennebula-login-panel"
+  },
+  "-119786698": {
+    "description": "Opennebula Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/opennebula-panel.yaml",
+    "nuclei_name": "opennebula-login-panel"
+  },
+  "1780061475": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/exposed-panels/scan2net-panel.yaml",
+    "nuclei_name": "scan2net"
+  },
+  "848114197": {
+    "description": "Quivr Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/quivr-panel.yaml",
+    "nuclei_name": "quivr-panel"
+  },
+  "-1010228102": {
+    "description": "Supershell C2",
+    "cpe": null,
+    "template": "http/exposed-panels/c2/supershell-c2.yaml",
+    "nuclei_name": "supershell-c2"
+  },
+  "-782553370": {
+    "description": "Usergate Ngfw/Utm Admin Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/usergate-ngfw-admin-panel.yaml",
+    "nuclei_name": "usergate-ngfw/utm-admin-panel"
+  },
+  "516202656": {
+    "description": "3Cx",
+    "cpe": "cpe:2.3:a:3cx:3cx:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/xphoneconnect-admin-panel.yaml",
+    "nuclei_name": "3cx"
+  },
+  "-1142586156": {
+    "description": "Papercut Ng",
+    "cpe": "cpe:2.3:a:papercut:papercut_ng:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/papercut-ng-panel.yaml",
+    "nuclei_name": "papercut-ng"
+  },
+  "873381299": {
+    "description": "Pan Os Management Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/panos-management-panel.yaml",
+    "nuclei_name": "pan-os-management-panel"
+  },
+  "864100810": {
+    "description": "Myq Print Server Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/myq-panel.yaml",
+    "nuclei_name": "myq-print-server-panel"
+  },
+  "784616151": {
+    "description": "Myq Print Server Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/myq-panel.yaml",
+    "nuclei_name": "myq-print-server-panel"
+  },
+  "-2012429205": {
+    "description": "Myq Print Server Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/myq-panel.yaml",
+    "nuclei_name": "myq-print-server-panel"
+  },
+  "-924708843": {
+    "description": "Myq Print Server Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/myq-panel.yaml",
+    "nuclei_name": "myq-print-server-panel"
+  },
+  "1531008637": {
+    "description": "Hoppscotch Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/hoppscotch-panel.yaml",
+    "nuclei_name": "hoppscotch-panel"
+  },
+  "-608698287": {
+    "description": "Ysoft Safeq Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/ysoft/safeq-panel.yaml",
+    "nuclei_name": "ysoft-safeq-panel"
+  },
+  "93381563": {
+    "description": "Ysoft Safeq Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/ysoft/safeq-panel.yaml",
+    "nuclei_name": "ysoft-safeq-panel"
+  },
+  "1499876150": {
+    "description": "Expedition",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-9465.yaml",
+    "nuclei_name": "expedition"
+  },
+  "-211006074": {
+    "description": "Monitorr",
+    "cpe": "cpe:2.3:a:monitorr:monitorr:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-28871.yaml",
+    "nuclei_name": "monitorr"
+  },
+  "-800551065": {
+    "description": "Forticlientems",
+    "cpe": null,
+    "template": "http/cves/2026/CVE-2026-21643.yaml",
+    "nuclei_name": "forticlientems"
+  },
+  "-1653412201": {
+    "description": "Fortinet Fortiauthenticator",
+    "cpe": "cpe:2.3:a:fortinet:fortiauthenticator:*:*:*:*:*:*:*",
+    "template": "http/exposed-panels/fortinet/fortiauthenticator-detect.yaml",
+    "nuclei_name": "fortinet-fortiauthenticator"
+  },
+  "-456405319": {
+    "description": "Panel",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-49132.yaml",
+    "nuclei_name": "panel"
+  },
+  "846001371": {
+    "description": "Panel",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-49132.yaml",
+    "nuclei_name": "panel"
+  },
+  "-313371739": {
+    "description": "Arcane Login Panel",
+    "cpe": null,
+    "template": "http/exposed-panels/arcane-login-panel.yaml",
+    "nuclei_name": "arcane-login-panel"
+  },
+  "-299520369": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/yonyou/yonyou-u8-sqli.yaml",
+    "nuclei_name": "yonyou-u8-bx-historydatacheck---sql-injection"
+  },
+  "1085941792": {
+    "description": "Yonyou Ufida Erp Nc",
+    "cpe": "cpe:2.3:a:yonyou:ufida_erp-nc:*:*:*:*:*:*:*",
+    "template": "http/cves/2025/CVE-2025-2711.yaml",
+    "nuclei_name": "yonyou-ufida-erp-nc"
+  },
+  "-911494769": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/hikvision/hikvision-ivms-file-upload-rce.yaml",
+    "nuclei_name": "hikvision-ivms-8700---file-upload-remote-code-execution"
+  },
+  "-808437027": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/hikvision/hikvision-js-files-upload.yaml",
+    "nuclei_name": "hikvision-isecure-center---file-upload"
+  },
+  "1967132225": {
+    "description": "Tongda2000 Office Anywhere 2017",
+    "cpe": "cpe:2.3:a:tongda2000:office_anywhere_2017:*:*:*:*:*:*:*",
+    "template": "http/vulnerabilities/tongda/tongda-video-file-read.yaml",
+    "nuclei_name": "tongda2000-office-anywhere-2017"
+  },
+  "617142232": {
+    "description": "Moticdsm",
+    "cpe": null,
+    "template": "http/vulnerabilities/other/motic-dsm-arbitrary-file-read.yaml",
+    "nuclei_name": "moticdsm"
+  },
+  "489905671": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/other/halo-tism-sqli.yaml",
+    "nuclei_name": "halo-itsm---pre-authentication-sql-injection"
+  },
+  "413602919": {
+    "description": "Elgg",
+    "cpe": null,
+    "template": "http/vulnerabilities/other/elgg-sqli.yaml",
+    "nuclei_name": "elgg"
+  },
+  "458134656": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/other/easycvr-arbitrary-file-read.yaml",
+    "nuclei_name": "easycvr-video-management---arbitrary-file-read"
+  },
+  "-58141038": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/other/cpas-managment-lfi.yaml",
+    "nuclei_name": "cpas-management-system---arbitrary-file-read"
+  },
+  "-1474228802": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/other/zqnb-educationcloud-exposure.yaml",
+    "nuclei_name": "zhongqing-education-cloud-platform---information-exposure"
+  },
+  "-1443008128": {
+    "description": "Opencart",
+    "cpe": "cpe:2.3:a:opencart:opencart:*:*:*:*:*:*:*",
+    "template": "http/vulnerabilities/other/opencart-core-sqli.yaml",
+    "nuclei_name": "opencart"
+  },
+  "-1864630356": {
+    "description": "Marimo",
+    "cpe": null,
+    "template": "javascript/cves/2026/CVE-2026-39987.yaml",
+    "nuclei_name": "marimo"
+  },
+  "-165268926": {
+    "description": "Jan",
+    "cpe": "cpe:2.3:a:homebrew:jan:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-36857.yaml",
+    "nuclei_name": "jan"
+  },
+  "1474455751": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/infinitt/infinitt-pacs-file-upload.yaml",
+    "nuclei_name": "infinitt-pacs-system---arbitary-file-upload"
+  },
+  "702238928": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/infinitt/infinitt-pacs-file-upload.yaml",
+    "nuclei_name": "infinitt-pacs-system---arbitary-file-upload"
+  },
+  "-319724102": {
+    "description": "Infoblox Netmri",
+    "cpe": "cpe:2.3:a:infoblox:netmri:*:*:*:*:*:*:*",
+    "template": "http/cves/2025/CVE-2025-32815.yaml",
+    "nuclei_name": "infoblox-netmri"
+  },
+  "-859381597": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/hcm/hcm-cloud-lfi.yaml",
+    "nuclei_name": "hcm-cloud---arbitrary-file-read"
+  },
+  "-1935899595": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/vulnerabilities/dahua/dahua-icc-backdoor-user.yaml",
+    "nuclei_name": "dahua-intelligent-iot---information-disclosure"
+  },
+  "-1721140132": {
+    "description": "Megatech Msnswitch Firmware",
+    "cpe": "cpe:2.3:o:megatech:msnswitch_firmware:*:*:*:*:*:*:*",
+    "template": "http/cves/2022/CVE-2022-32429.yaml",
+    "nuclei_name": "megatech-msnswitch-firmware"
+  },
+  "571240285": {
+    "description": "Cybelsoft Thinvnc",
+    "cpe": "cpe:2.3:a:cybelsoft:thinvnc:*:*:*:*:*:*:*",
+    "template": "http/cves/2022/CVE-2022-25226.yaml",
+    "nuclei_name": "cybelsoft-thinvnc"
+  },
+  "97540678": {
+    "description": "Geoserver",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-36404.yaml",
+    "nuclei_name": "geoserver"
+  },
+  "1895809524": {
+    "description": "Web Help Desk",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-28986.yaml",
+    "nuclei_name": "web-help-desk"
+  },
+  "1357234275": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-45388.yaml",
+    "nuclei_name": "hoverfly-<-1.10.3---arbitrary-file-read"
+  },
+  "-1952619005": {
+    "description": "Fogproject",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-39914.yaml",
+    "nuclei_name": "fogproject"
+  },
+  "-741058468": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-34152.yaml",
+    "nuclei_name": "shenzhen-aitemi-m300-wi-fi-repeater-\u2013-unauthenticated-remote-command-execution-via-`time`-parameter"
+  },
+  "-1166125415": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2026/CVE-2026-3055.yaml",
+    "nuclei_name": "citrix-netscaler-saml-idp---memory-overread"
+  },
+  "-1292923998": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2026/CVE-2026-3055.yaml",
+    "nuclei_name": "citrix-netscaler-saml-idp---memory-overread"
+  },
+  "-631559155": {
+    "description": "Paloaltonetworks Pan Os",
+    "cpe": "cpe:2.3:o:paloaltonetworks:pan-os:*:*:*:*:*:*:*",
+    "template": "http/cves/2018/CVE-2018-10141.yaml",
+    "nuclei_name": "paloaltonetworks-pan-os"
+  },
+  "1185161484": {
+    "description": "Santesoft Sante Pacs Server",
+    "cpe": "cpe:2.3:a:santesoft:sante_pacs_server:*:*:*:*:*:*:*",
+    "template": "http/cves/2025/CVE-2025-2264.yaml",
+    "nuclei_name": "santesoft-sante-pacs-server"
+  },
+  "1209838013": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-34028.yaml",
+    "nuclei_name": "commvault---ssrf-via-/commandcenter/deploywebpackage.do"
+  },
+  "8309143": {
+    "description": "Mikopbx",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-52207.yaml",
+    "nuclei_name": "mikopbx"
+  },
+  "-177043778": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-12480.yaml",
+    "nuclei_name": "triofox---improper-access-control"
+  },
+  "1798893256": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-53118.yaml",
+    "nuclei_name": "securden-unified-pam---authentication-bypass"
+  },
+  "-766529773": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-53118.yaml",
+    "nuclei_name": "securden-unified-pam---authentication-bypass"
+  },
+  "-1123780655": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-27506.yaml",
+    "nuclei_name": "nocodb-<-0.258.0---reflected-xss-in-password-reset"
+  },
+  "1163764264": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-30406.yaml",
+    "nuclei_name": "gladinet-centrestack-<-16.4.10315.56368-use-of-hard-coded-key-leads-to-unauthenticated-rce"
+  },
+  "-1033616879": {
+    "description": "Ideacms",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-5569.yaml",
+    "nuclei_name": "ideacms"
+  },
+  "-1924700661": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2025/CVE-2025-22952.yaml",
+    "nuclei_name": "elestio-memos-<=-v0.24.0---server-side-request-forgery"
+  },
+  "1375401192": {
+    "description": "Vicidial",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-8503.yaml",
+    "nuclei_name": "vicidial"
+  },
+  "-1983413099": {
+    "description": "Bazarr",
+    "cpe": "cpe:2.3:a:bazarr:bazarr:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-40348.yaml",
+    "nuclei_name": "bazarr"
+  },
+  "831854882": {
+    "description": "Landray Ekp",
+    "cpe": "cpe:2.3:a:landray:landray_ekp:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-11238.yaml",
+    "nuclei_name": "landray-ekp"
+  },
+  "-661694518": {
+    "description": "Timetrax",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-39250.yaml",
+    "nuclei_name": "timetrax"
+  },
+  "-1496590341": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-10081.yaml",
+    "nuclei_name": "codechecker-<=-6.24.1---authentication-bypass"
+  },
+  "-2051052918": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-8181.yaml",
+    "nuclei_name": "flowise-<=-1.8.2-authentication-bypass"
+  },
+  "871154672": {
+    "description": "Ruifang Tech Rebuild",
+    "cpe": "cpe:2.3:a:ruifang-tech:rebuild:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-1021.yaml",
+    "nuclei_name": "ruifang-tech-rebuild"
+  },
+  "-282504889": {
+    "description": "Lylme Spage",
+    "cpe": "cpe:2.3:a:lylme:lylme_spage:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-34982.yaml",
+    "nuclei_name": "lylme-spage"
+  },
+  "-1180440057": {
+    "description": "Smartbear Swagger Ui",
+    "cpe": "cpe:2.3:a:smartbear:swagger_ui:*:*:*:*:*:*:*",
+    "template": "headless/cves/2018/CVE-2018-25031.yaml",
+    "nuclei_name": "smartbear-swagger-ui"
+  },
+  "1212523028": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-36117.yaml",
+    "nuclei_name": "reposilite->=-3.3.0,-<-3.5.12---arbitrary-file-read"
+  },
+  "1099370896": {
+    "description": "Quicklancer",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-7188.yaml",
+    "nuclei_name": "quicklancer"
+  },
+  "1015186617": {
+    "description": "Arcserve Udp",
+    "cpe": "cpe:2.3:a:arcserve:udp:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-0799.yaml",
+    "nuclei_name": "arcserve-udp"
+  },
+  "-283003760": {
+    "description": "Gestsup",
+    "cpe": "cpe:2.3:a:gestsup:gestsup:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-23163.yaml",
+    "nuclei_name": "gestsup"
+  },
+  "-223126228": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-39903.yaml",
+    "nuclei_name": "solara-<1.35.1---local-file-inclusion"
+  },
+  "-109972155": {
+    "description": "Journyx Jtime",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-6893.yaml",
+    "nuclei_name": "journyx-jtime"
+  },
+  "-575790689": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-27292.yaml",
+    "nuclei_name": "docassemble---local-file-inclusion"
+  },
+  "1491301339": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-4836.yaml",
+    "nuclei_name": "edito-cms---sensitive-data-leak"
+  },
+  "-1005691603": {
+    "description": "Automationanywhere Automation 360",
+    "cpe": "cpe:2.3:a:automationanywhere:automation_360:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-6922.yaml",
+    "nuclei_name": "automationanywhere-automation-360"
+  },
+  "1696974531": {
+    "description": "Apache Pinot",
+    "cpe": "cpe:2.3:a:apache:pinot:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-56325.yaml",
+    "nuclei_name": "apache-pinot"
+  },
+  "-1429839495": {
+    "description": "Stitionai Devika",
+    "cpe": "cpe:2.3:a:stitionai:devika:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-40422.yaml",
+    "nuclei_name": "stitionai-devika"
+  },
+  "733091897": {
+    "description": "Openmetadata",
+    "cpe": "cpe:2.3:a:open-metadata:openmetadata:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-28253.yaml",
+    "nuclei_name": "openmetadata"
+  },
+  "-1258058404": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-35627.yaml",
+    "nuclei_name": "tileserver-api---cross-site-scripting"
+  },
+  "195291629": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-2862.yaml",
+    "nuclei_name": "lg-led-assistant---unauthenticated-password-reset"
+  },
+  "-1224668706": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-8517.yaml",
+    "nuclei_name": "spip-bigup-plugin---remote-code-execution"
+  },
+  "439373620": {
+    "description": "UNKNOWN",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-6587.yaml",
+    "nuclei_name": "litellm---server-side-request-forgery"
+  },
+  "-1218152116": {
+    "description": "Zoneminder",
+    "cpe": "cpe:2.3:a:zoneminder:zoneminder:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-43360.yaml",
+    "nuclei_name": "zoneminder"
+  },
+  "1111283449": {
+    "description": "Onenav",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-33832.yaml",
+    "nuclei_name": "onenav"
+  },
+  "-1036943727": {
+    "description": "Fastadmin",
+    "cpe": "cpe:2.3:a:fastadmin:fastadmin:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-7928.yaml",
+    "nuclei_name": "fastadmin"
+  },
+  "-1047157256": {
+    "description": "Aim",
+    "cpe": "cpe:2.3:a:aimstack:aim:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-6396.yaml",
+    "nuclei_name": "aim"
+  },
+  "1300107149": {
+    "description": "Fit2Cloud 1Panel",
+    "cpe": "cpe:2.3:a:fit2cloud:1panel:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-39907.yaml",
+    "nuclei_name": "fit2cloud-1panel"
+  },
+  "1453309674": {
+    "description": "Fit2Cloud 1Panel",
+    "cpe": "cpe:2.3:a:fit2cloud:1panel:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-39907.yaml",
+    "nuclei_name": "fit2cloud-1panel"
+  },
+  "-250963920": {
+    "description": "Jeecg Boot",
+    "cpe": null,
+    "template": "http/cves/2024/CVE-2024-48307.yaml",
+    "nuclei_name": "jeecg-boot"
+  },
+  "524332373": {
+    "description": "Vvvebjs",
+    "cpe": "cpe:2.3:a:vvvebjs:vvvebjs:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-29272.yaml",
+    "nuclei_name": "vvvebjs"
+  },
+  "160707013": {
+    "description": "Severalnines Clustercontrol",
+    "cpe": "cpe:2.3:a:severalnines:clustercontrol:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-41628.yaml",
+    "nuclei_name": "severalnines-clustercontrol"
+  },
+  "-1815707560": {
+    "description": "Severalnines Clustercontrol",
+    "cpe": "cpe:2.3:a:severalnines:clustercontrol:*:*:*:*:*:*:*",
+    "template": "http/cves/2024/CVE-2024-41628.yaml",
+    "nuclei_name": "severalnines-clustercontrol"
+  },
+  "159985907": {
+    "description": "Simple Editor",
+    "cpe": null,
+    "template": "http/cves/2023/CVE-2023-40504.yaml",
+    "nuclei_name": "simple-editor"
+  },
+  "-614262549": {
+    "description": "Eyoucms",
+    "cpe": "cpe:2.3:a:eyoucms:eyoucms:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-37645.yaml",
+    "nuclei_name": "eyoucms"
+  },
+  "-1477045616": {
+    "description": "Provectus Ui",
+    "cpe": "cpe:2.3:a:provectus:ui:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-52251.yaml",
+    "nuclei_name": "provectus-ui"
+  },
+  "-1830859634": {
+    "description": "Hikvision Intercom Broadcast System",
+    "cpe": "cpe:2.3:o:hikvision:intercom_broadcast_system:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-6895.yaml",
+    "nuclei_name": "hikvision-intercom-broadcast-system"
+  },
+  "127711143": {
+    "description": "Ectouch",
+    "cpe": "cpe:2.3:a:ectouch:ectouch:*:*:*:*:*:*:*",
+    "template": "http/cves/2023/CVE-2023-39560.yaml",
+    "nuclei_name": "ectouch"
+  },
+  "1386054408": {
+    "description": "Simple Realtime Server",
+    "cpe": null,
+    "template": "headless/cves/2024/CVE-2024-29882.yaml",
+    "nuclei_name": "simple-realtime-server"
+  },
+  "-1450125239": {
+    "description": "Siyuan",
+    "cpe": null,
+    "template": "http/cves/2026/CVE-2026-31809.yaml",
+    "nuclei_name": "siyuan"
+  },
+  "-1446811182": {
+    "description": "Blinko",
+    "cpe": null,
+    "template": "http/cves/2026/CVE-2026-23483.yaml",
+    "nuclei_name": "blinko"
+  },
+  "-717082057": {
+    "description": "Blinko",
+    "cpe": null,
+    "template": "http/cves/2026/CVE-2026-23483.yaml",
+    "nuclei_name": "blinko"
+  },
+  "-1279687529": {
+    "description": "Anything Llm",
+    "cpe": null,
+    "template": "http/cves/2026/CVE-2026-21484.yaml",
+    "nuclei_name": "anything-llm"
+  },
+  "1727196746": {
+    "description": "Langflow",
+    "cpe": null,
+    "template": "http/cves/2026/CVE-2026-33017.yaml",
+    "nuclei_name": "langflow"
+  },
+  "-276846707": {
+    "description": "Youphptube Encoder",
+    "cpe": "cpe:2.3:a:youphptube:youphptube_encoder:*:*:*:*:*:*:*",
+    "template": "http/cves/2019/CVE-2019-5128.yaml",
+    "nuclei_name": "youphptube-encoder"
+  },
+  "-847792508": {
+    "description": "Kubernetes",
+    "cpe": null,
+    "template": "http/cves/2019/CVE-2019-11253.yaml",
+    "nuclei_name": "kubernetes"
+  },
+  "177980953": {
+    "description": "Citrix Netscaler Sd Wan",
+    "cpe": "cpe:2.3:a:citrix:netscaler_sd-wan:*:*:*:*:*:*:*",
+    "template": "http/cves/2019/CVE-2019-12989.yaml",
+    "nuclei_name": "citrix-netscaler-sd-wan"
+  },
+  "1521468900": {
+    "description": "Kramerav Viaware",
+    "cpe": "cpe:2.3:a:kramerav:viaware:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-35064.yaml",
+    "nuclei_name": "kramerav-viaware"
+  },
+  "-356182173": {
+    "description": "Webpanel",
+    "cpe": "cpe:2.3:a:control-webpanel:webpanel:*:*:*:*:*:*:*",
+    "template": "http/cves/2021/CVE-2021-45467.yaml",
+    "nuclei_name": "webpanel"
+  },
+  "268280373": {
+    "description": "Mitel Shoretel",
+    "cpe": "cpe:2.3:h:mitel:shoretel:*:*:*:*:*:*:*",
+    "template": "http/cves/2020/CVE-2020-28351.yaml",
+    "nuclei_name": "mitel-shoretel"
+  }
+}
